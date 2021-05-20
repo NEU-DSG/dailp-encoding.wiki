@@ -11,7 +11,7 @@ It also has higher level building blocks for things like [modal dialogs](https:/
 You may run into scenarios where a particular interaction could be implemented using either JavaScript or purely with CSS.
 A good mantra to follow is:
 
-> If you can do it with CSS, then do it with CSS.
+> If it *can* be done with CSS, then it *should* be done with CSS.
 
 We stick to this philosophy because CSS is wicked fast and [linaria](https://github.com/callstack/linaria) provides us with powerful styling tools that incurs no runtime performance loss compared to vanilla CSS.
 Look [here](https://github.com/callstack/linaria#syntax) to get a basic feel for how styling with linaria works.
