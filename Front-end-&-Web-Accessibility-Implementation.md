@@ -34,9 +34,3 @@ This prevents weird styling behavior on mobile, where using `:hover` without the
 Generally speaking, this isn't what we want and leaves users with the impression that there's an emulated mouse controlled by their taps.
 Instead, we want our default styles to always apply on devices which don't have hover capabilities, like mobile devices.
 Then, on those that *do*, like the desktop, we have specialized `:hover` styles.
-
-## Icons
-
-We generally avoid using icons where possible.
-However, if you must use an icon, then prefer to use the Material Design collection of [`react-icons`](https://react-icons.github.io/react-icons/icons?name=md).
-We prefer Material Design icons simply because there is a large selection of them, providing us with a consistent aesthetic.
