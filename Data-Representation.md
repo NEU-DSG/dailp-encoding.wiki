@@ -1,0 +1,51 @@
+We currently store all of our data in JSON format on [MongoDB](https://www.mongodb.com/).
+
+## Representation
+The schema for each data structure is defined in just one place by Rust code.
+From there, we automatically generate a strict JSON representation of the data that allows us to store it in MongoDB and query data with GraphQL.
+Our data ingestion process uses the same code that defines the data structures, preventing us from ever creating invalid data.
+Finally, the front-end code validates all queries against the automatically generated GraphQL schema.
+This multi-stage process ensures type safety and data validation across all layers of the technical stack, without ever repeating a data definition.
+If we need to change the shape of a data structure at any point, the change can be made in one place. Any code which could build invalid data refuses to even run. 
+
+## Storage
+
+## Access
+
+
+Another benefit of using GraphQL as a data layer is that we explicitly define the fields we want, meaning if a field is removed, then the query fails to pass schema validation *at build time*, rather than just at query time.
+
+## Alternatives
+We have discussed several alternatives for data representation and access. 
+
+### Text Encoding Initiative ([TEI](https://tei-c.org/)) XML
+
+- Storing our data in TEI would likely entail the use of [BaseX](https://basex.org/), an XML database toolkit. From there, BaseX supports data access via JSON-LD or XQuery.
+- We don't get automated build time type validation using JSON-LD or connecting to BaseX. We get schema validation when inserting into the database, but our code could still build invalid data structures.
+- We likely want to write some data transformations or migrations, which requires [XSLT](https://www.w3schools.com/xml/xsl_intro.asp), a separate language for transforming XML documents.
+- To really understand JSON-LD, you need to understand RDF and how triplestores work. You will likely also still write queries in SPARQL.
+- Using BaseX + LD + XSLT requires understanding TEI/XML, XSLT, JSON-LD, BaseX, XQuery, RDF, and SPARQL. I could find few online resources accessible to myself as a software engineer.
+  By avoiding LD as a requirement, we could reduce that list to TEI/XML, XSLT, BaseX, and XQuery. This is the XML tech stack, which has been around for a while but modern resources are still lacking. They are also more difficult to integrate with a modern tech stack.
+  Using MongoDB + GraphQL requires understanding MongoDB, GraphQL, and JSON, which are currently ubiquitous tools on the web.
+
+### Linked Linguistic Open Data (LLOD)
+We use GraphQL as our domain-local data layer, but may provide a linked data add-on in the future to connect this project with the semantic web. Thus, we avoid limiting ourselves to its data representation internally because linked data isn't ideal for data storage or querying. The following are some notes from my research on LLOD.
+
+- [Linked Data example from WordNet](https://elex.link/elex2017/wp-content/uploads/2017/09/paper36.pdf): WordNet's use of linked data raises several questions around who determines the semantic hierarchy and the ontology that describes a language. By leaning on bodies like WordNet or the W3C (which consist of corporate representatives) to craft linguistically sound LD ontologies that we use to represent Cherokee, we are taking the agency out of speakers hands.
+- [JSON-LD](http://manu.sporny.org/2014/json-ld-origins-2/) can be stored in MongoDB, but it requires lots of extra schema information to handle properly.
+- Examples of usage: [Bilingual Dictionaries in LD](https://www.w3.org/2015/09/bpmlod-reports/bilingual-dictionaries/), [JSON-LD in MongoDB](https://www.slideshare.net/gkellogg1/jsonld-and-mongodb), [Ontolex Specification](https://www.w3.org/2016/05/ontolex/#core). 
+  It's very difficult to find documentation of LLOD standards like ontolex and lexinfo. The W3C specifications are esoteric and unclear, written for internal understanding and largely relying on existing knowledge of the system.
+- Little tooling available for working with LD queries.
+  + [HyperGraphQL](https://github.com/hypergraphql/hypergraphql), which could make it easier to query a LD triplestore, is not consistently maintained
+  + Tooling is mostly in Java, which we don't plan to use
+- [JSON-LD Playground](https://json-ld.org/playground/): Helpful for visualizing what JSON-LD representations and queries could look like.
+- We would need to choose several prescriptive ontologies up-front
+  + [`ontolex/morph`](https://github.com/ontolex/morph): The morphology module of ontolex.
+    I could only find one maintainer (?), and the `ontolex` project seems to have only a few actual contributors on GitHub.
+    This particular module is very much incomplete and has [zero documentation](https://ontolex.github.io/morph/) at the moment.
+  + [mmoon](https://mmoon.org): ontology for morphology, I haven't found much more information.
+- However much it may seem like a great tool, LD is esoteric in the technical community. It seems only useful so far for the collection of information, not for data access or manipulation.
+- Linked data sources frequently expose a public SPARQL endpoint, which is an unfortunate practice because SPARQL is built very similarly to SQL. [SPARQL injection](https://morelab.deusto.es/code_injection/index.html) is a vulnerability for the same reason that [SQL injection](https://www.w3schools.com/sql/sql_injection.asp) is why _nobody_ publicly exposes a SQL server to arbitrary queries. We can instead only allow strictly defined queries using GraphQL, which avoids a host of related issues.
+- LD allows us to define our resources in terms of some standard schemas, but there is no reason that our website needs to access the data as LD or via SPARQL. Where we gain ground is in connecting to other LD resources, like other language archives or knowledge graphs.
+
+
