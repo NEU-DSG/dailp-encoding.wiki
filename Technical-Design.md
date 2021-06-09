@@ -1,0 +1,1 @@
+- [Data Representation](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Representation)
