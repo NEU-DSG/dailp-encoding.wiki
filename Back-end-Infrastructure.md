@@ -1,3 +1,10 @@
+## Resources
+
 The following is a list of resources that I've used while setting up the infrastructure on this project.
 - [You don't need that bastion host](https://medium.com/@henriksylvesterpedersen/you-dont-need-that-bastion-host-cd1b1717a9e7): Blog post describing how to secure AWS EC2 machines in a public subnet rather than routing SSH through a "bastion host"
 - [Deploying NixOS using Terraform](https://nix.dev/tutorials/deploying-nixos-using-terraform)
+
+## Alternatives
+
+- [ArangoDB](https://www.arangodb.com/): I have considered switching to ArangoDB because it is multi-model, natively supporting both nested document structures like MongoDB does, and graph relations, unique to this type of database. This could make modeling community contributions, collaboration, and word relationships easier than with MongoDB or Postgresql. ArangoDB does have less userbase, but it is very straightforward to learn once you understand MongoDB and are comfortable with JSON.
+- [PostgreSQL](https://www.postgresql.org/): The most popular open-source database, built on SQL. It is relational, which also means that it favors a flat structure with many tables that refer to each-other. Nested structures, especially of arbitrary depth, are more difficult to model in this system. JSON fields are supported, but they are second-class and require special handling to query and update. Schema management is required, and table fields have stricter requirements than in MongoDB. Since we're routing all DB management through Rust, we can rely on that code to enforce type safety and consistency, especially since that's where data migrations will run from anyway. NoSQL makes minor type changes like field additions and removals fairly trivial by obviating the need for an explicit migration, whereas PostgreSQL would need explicit migration for any/all data model changes.
