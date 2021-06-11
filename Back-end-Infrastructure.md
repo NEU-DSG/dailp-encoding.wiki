@@ -1,3 +1,16 @@
+## Bird's Eye View
+
+The back-end infrastructure for DAILP is built from a few different layers.
+
+- Data storage: MongoDB three-node replica set deployed on AWS EC2
+- Data access: GraphQL server written in Rust deployed on AWS Lambda
+- Data migration: Rust code that runs in GitHub Actions on-demand
+- Web hosting: AWS Amplify deployment
+
+## Infrastructure Deployment
+
+We currently deploy our back-end infrastructure with the Serverless Framework and AWS Cloudformation templates. Infrastructure deployments run in GitHub Actions on every commit to the `main` git branch. At the moment, we only have one deployment environment that lives on the `library-dev` AWS account.
+
 ## Resources
 
 The following is a list of resources that I've used while setting up the infrastructure on this project.
@@ -5,6 +18,8 @@ The following is a list of resources that I've used while setting up the infrast
 - [Deploying NixOS using Terraform](https://nix.dev/tutorials/deploying-nixos-using-terraform)
 
 ## Alternatives
+
+The following is my notes on several alternative data storage solutions we have considered and not used thus far.
 
 - [ArangoDB](https://www.arangodb.com/): I have considered switching to ArangoDB because it is multi-model, natively supporting both nested document structures like MongoDB does, and graph relations, unique to this type of database. This could make modeling community contributions, collaboration, and word relationships easier than with MongoDB or Postgresql. ArangoDB does have less userbase, but it is very straightforward to learn once you understand MongoDB and are comfortable with JSON. It uses its own query language, AQL, which is pretty similar to SQL but using JSON, branching constructs familiar from JavaScript, and native graph traversal queries. This is more powerful than MongoDB's queries and aggregations, but may have slightly more learning curve. Schemas are supported, using standard JSON schema. [Rust ODM for ArangoDB](https://docs.rs/aragog/0.12.0/aragog/). [NixOS service example](https://discourse.nixos.org/t/arangodb-installation-and-how-to/2105/3)
 - [PostgreSQL](https://www.postgresql.org/): The most popular open-source database, built on SQL. It is relational, which also means that it favors a flat structure with many tables that refer to each-other. Nested structures, especially of arbitrary depth, are more difficult to model in this system. JSON fields are supported, but they are second-class and require special handling to query and update. Schema management is required, and table fields have stricter requirements than in MongoDB. Since we're routing all DB management through Rust, we can rely on that code to enforce type safety and consistency, especially since that's where data migrations will run from anyway. NoSQL makes minor type changes like field additions and removals fairly trivial by obviating the need for an explicit migration, whereas PostgreSQL would need explicit migration for any/all data model changes. [ORM for Rust](https://diesel.rs/)
