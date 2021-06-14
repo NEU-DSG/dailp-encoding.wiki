@@ -6,7 +6,38 @@ From there, we automatically generate a strict JSON representation of the data t
 Our data ingestion process uses the same code that defines the data structures, preventing us from ever creating invalid data.
 Finally, the front-end code validates all queries against the automatically generated GraphQL schema.
 This multi-stage process ensures type safety and data validation across all layers of the technical stack, without ever repeating a data definition.
-If we need to change the shape of a data structure at any point, the change can be made in one place. Any code which could build invalid data refuses to even run. 
+If we need to change the shape of a data structure at any point, the change can be made in one place. Any code which could build invalid data refuses to even run.
+
+Take the following example:
+
+```rs
+/// A single word in an annotated document.
+/// One word contains several layers of interpretation, including the original
+/// source text, multiple layers of linguistic annotation, and annotator notes.
+#[derive(Serialize, Deserialize, async_graphql::SimpleObject, Clone, Debug)]
+#[serde(rename_all = "camelCase")]
+#[graphql(complex)]
+pub struct AnnotatedForm {
+    #[serde(rename = "_id")]
+    /// Unique identifier of this form
+    pub id: String,
+    /// Original source text
+    pub source: String,
+    /// A normalized version of the word
+    pub normalized_source: Option<String>,
+    // More fields below...
+}
+```
+
+The above defines a new data structure called `AnnotatedForm` and annotates it with several specific features.
+- A `#[derive(X, Y, Z)]` block says that the following structure has traits `X`, `Y`, and `Z`, which can be derived automatically.
+  + The `Serialize` and `Deserialize` traits (from [`serde`](https://serde.rs/)) indicate that `AnnotatedForm` can be converted back and forth to formats like JSON or YAML. We convert the structure to JSON to store it in the database, and convert it from JSON upon retrieval.
+  + The `SimpleObject` trait indicates that `AnnotatedForm` should be represented as a type in our automatically generated GraphQL schema. Then, `AnnotatedForm` may be used as the result of any GraphQL query.
+  + `Clone` allows data of this shape to be explicitly copied.
+  + `Debug` allows one to print a human readable description of this structure for debugging purposes.
+- `#[serde(rename_all = "camelCase")]` converts all `snake_case` field names into equivalent `camelCase` when serializing the structure. In this case, `normalized_source` is serialized as `normalizedSource`. We apply this pattern across the board to match with the GraphQL/JS/JSON standard of `camelCase` names.
+- `#[graphql(complex)]` indicates to the GraphQL schema generator that we intend to add custom computed fields to the GraphQL type as Rust functions in addition to the intrinsic struct fields.
+- `#[serde(rename = "_id")]` on field `id` renames just that field during serialization to `_id` in order to make it the primary key in MongoDB.
 
 ## Storage
 
