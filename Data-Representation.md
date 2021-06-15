@@ -5,6 +5,7 @@ The schema for each data structure is defined in just one place by Rust code.
 From there, we automatically generate a strict JSON representation of the data that allows us to store it in MongoDB and query data with GraphQL.
 Our data ingestion process uses the same code that defines the data structures, preventing us from ever creating invalid data.
 Finally, the front-end code validates all queries against the automatically generated GraphQL schema.
+
 This multi-stage process ensures type safety and data validation across all layers of the technical stack, without ever repeating a data definition.
 If we need to change the shape of a data structure at any point, the change can be made in one place. Any code which could build invalid data refuses to even run.
 
@@ -41,8 +42,9 @@ The above defines a new data structure called `AnnotatedForm` and annotates it w
 
 ## Storage
 
-## Access
+We store all of our data in a MongoDB replica set.
 
+## Access
 
 Another benefit of using GraphQL as a data layer is that we explicitly define the fields we want, meaning if a field is removed, then the query fails to pass schema validation *at build time*, rather than just at query time.
 
