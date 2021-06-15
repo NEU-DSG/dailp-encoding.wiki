@@ -1,7 +1,8 @@
 We currently store all of our data in JSON format on [MongoDB](https://www.mongodb.com/).
 
 ## Representation
-The schema for each data structure is defined in just one place by Rust code.
+The schema for each data structure is defined in just one place by Rust code. All core data types are defined in a crate under the [`types` directory](https://github.com/NEU-DSG/dailp-encoding/tree/main/types).
+
 From there, we automatically generate a strict JSON representation of the data that allows us to store it in MongoDB and query data with GraphQL.
 Our data ingestion process uses the same code that defines the data structures, preventing us from ever creating invalid data.
 Finally, the front-end code validates all queries against the automatically generated GraphQL schema.
@@ -42,11 +43,15 @@ The above defines a new data structure called `AnnotatedForm` and annotates it w
 
 ## Storage
 
-We store all of our data in a MongoDB replica set.
+We store all of our data in a MongoDB replica set. MongoDB stores all data in a binary-encoded JSON format called BSON. In Rust code, we can use [`serde`](https://serde.rs/) for all conversion of data structures to and from BSON. We use the [official MongoDB Rust driver](https://docs.rs/mongodb/1.2.2/mongodb/).
 
 ## Access
 
-Another benefit of using GraphQL as a data layer is that we explicitly define the fields we want, meaning if a field is removed, then the query fails to pass schema validation *at build time*, rather than just at query time.
+To update and access data stored in MongoDB, we host a GraphQL server. The code for it is a Rust crate under the [`graphql` directory](https://github.com/NEU-DSG/dailp-encoding/tree/main/graphql).
+
+We use [`async-graphql`](https://github.com/async-graphql/async-graphql) to automatically derive a GraphQL schema. It provides lots of great features, like complex objects, async resolvers, batch data loading, and paged queries. I prefer it over the other popular GraphQL server library, [`juniper`](https://github.com/graphql-rust/juniper) because Juniper doesn't handle those features well.
+
+One benefit of using GraphQL as a data layer is that we explicitly define the fields we want in each query. Thus, if a field is removed in the back-end, then the front-end query fails to pass schema validation *at build time*, rather than just at query time.
 
 ## Alternatives
 We have discussed several alternatives for data representation and access. 
