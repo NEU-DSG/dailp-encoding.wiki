@@ -37,6 +37,7 @@ The following is my notes on several alternative data storage solutions we have 
   - ArangoDB does have less userbase, but it is very straightforward to learn once you understand MongoDB and are comfortable with JSON.
   - It uses its own query language, AQL, which is pretty similar to SQL but using JSON, branching constructs familiar from JavaScript, and native graph traversal queries. This is more powerful than MongoDB's queries and aggregations, but may have slightly more learning curve.
   - Schemas are supported, using standard JSON schema.
+  - Compared to MongoDB, it has a more solid open source commitment.
   - Tooling: [Rust ODM for ArangoDB](https://docs.rs/aragog/0.12.0/aragog/). [NixOS service example](https://discourse.nixos.org/t/arangodb-installation-and-how-to/2105/3)
 - [PostgreSQL](https://www.postgresql.org/): The most popular open-source database, built on SQL.
   - It is relational, which also means that it favors a flat structure with many tables that refer to each-other. Nested structures, especially of arbitrary depth, are more difficult to model in this system.
