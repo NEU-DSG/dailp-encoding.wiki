@@ -1,8 +1,14 @@
 ## Back-end
+
+All back-end code is written in [Rust](https://rust-lang.org).
+
 - [Data Representation](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Representation)
 - [Infrastructure](https://github.com/NEU-DSG/dailp-encoding/wiki/Back-end-Infrastructure)
 
 ## Front-end
+
+The front-end is written in [TypeScript](https://www.typescriptlang.org/), built with [React](https://reactjs.org/) and [Gatsby](https://www.gatsbyjs.com/).
+
 - [Accessibility guidelines](https://github.com/NEU-DSG/dailp-encoding/wiki/Front-end-&-Web-Accessibility-Implementation)
 
 ## Development Resources
