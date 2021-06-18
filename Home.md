@@ -8,7 +8,6 @@ DAILP is a community-based digital archive created to continuously support indig
 
 This wiki is broken down into several sections that correspond to major workflows within the project.
 
-- Annotation and Analysis: Details about how 
-- [Technical Design](https://github.com/NEU-DSG/dailp-encoding/wiki/Technical-Design): How the project is built
+- Annotation and Analysis: Details about how language data flows through the system.
+- [Technical Design](https://github.com/NEU-DSG/dailp-encoding/wiki/Technical-Design): How the project is built and links to in-depth technical documentation for writing code on DAILP.
 - Community-based Design: Workflows for user experience and community-based participatory design within the project
-- [Development Resources](https://github.com/NEU-DSG/dailp-encoding/wiki/Development-Resources): Links to in-depth technical documentation for writing code on DAILP.
