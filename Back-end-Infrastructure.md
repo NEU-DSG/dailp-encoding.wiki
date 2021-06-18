@@ -22,8 +22,11 @@ Using Nix(OS) secures many guarantees for a project. We can rely on reproducible
 ## Resources
 
 The following is a list of resources that I've used while setting up the infrastructure on this project.
-- [You don't need that bastion host](https://medium.com/@henriksylvesterpedersen/you-dont-need-that-bastion-host-cd1b1717a9e7): Blog post describing how to secure AWS EC2 machines in a public subnet rather than routing SSH through a "bastion host"
+
+- [1 page intro to Nix expression language](https://github.com/tazjin/nix-1p)
+- [Introduction to Nix flakes](https://www.tweag.io/blog/2020-05-25-flakes/)
 - [Deploying NixOS using Terraform](https://nix.dev/tutorials/deploying-nixos-using-terraform)
+- [You don't need that bastion host](https://medium.com/@henriksylvesterpedersen/you-dont-need-that-bastion-host-cd1b1717a9e7): Blog post describing how to secure AWS EC2 machines in a public subnet rather than routing SSH through a "bastion host"
 
 ## Alternatives
 
