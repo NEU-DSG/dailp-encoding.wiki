@@ -9,13 +9,13 @@ The back-end infrastructure for DAILP is built from a few different layers.
 
 ## Infrastructure Deployment
 
-We use [Terraform](https://www.terraform.io/) for all infrastructure provisioning and back-end deployment because it flexibly handles complex deployments across multiple environments. Infrastructure deployments run in GitHub Actions on every commit to the `main` and `dev` git branches. These deploy to the `library-prod` and `library-dev` AWS accounts, respectively.
+We use [Terraform](https://www.terraform.io/) for all infrastructure provisioning and back-end deployment because it flexibly handles complex deployments across multiple environments. Infrastructure deployments run in [GitHub Actions](https://github.com/NEU-DSG/dailp-encoding/actions/workflows/main.yml) on every commit to the `main` and `dev` git branches. These deploy to the `library-prod` and `library-dev` AWS accounts, respectively.
 
-Builds are driven by [Nix](https://nixos.org/manual/nix/stable/#chap-introduction), a purely functional package manager, because it makes builds perfectly reproducible across machines with pinned package versions and immutable build outputs. Nix makes building and running the exact same program in many places exceedingly easy.
+Builds are driven by [Nix](https://nixos.org/manual/nix/stable/#chap-introduction), a purely functional package manager, because it makes builds perfectly reproducible across machines with pinned package versions and immutable build outputs. Nix makes building and running the exact same program in many places exceedingly easy. The build process is defined by [`flake.nix`](https://github.com/NEU-DSG/dailp-encoding/blob/dev/flake.nix) at the root of the repository, and [`terraform/main.nix`](https://github.com/NEU-DSG/dailp-encoding/blob/dev/terraform/main.nix) is the entry-point to our Terraform module.
 
 We also use [terranix](https://terranix.org/) to unify our usage of Nix with Terraform, so that contributors only have to learn the Nix expression language rather than both Nix expressions and the Terraform DSL.
 
-Finally, the MongoDB servers we deploy on EC2 will run [NixOS](https://nixos.org/), a Linux distribution powered by the Nix package manager, whose entire state can be represented in one config file. Any configuration changes are executed with a rolling upgrade that rolls back if failed.
+Finally, the MongoDB servers we deploy on EC2 run [NixOS](https://nixos.org/), a Linux distribution powered by the Nix package manager, whose entire state can be represented in one config file. Any configuration changes are executed with a rolling upgrade that rolls back if failed.
 
 Using Nix(OS) secures many guarantees for a project. We can rely on reproducible deployments, so deploying to a new environment called `staging` (in addition to `dev` and `prod`) would be little more manual effort than making a new Git branch. New contributors only have to install Nix on their system to start developing, and then Nix will handle getting the right Rust version (and associated tooling) and making a development shell to work in. This eliminates any confusion about needing certain dependency versions or programs running differently on MacOS vs Linux, etc.
 
