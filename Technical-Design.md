@@ -2,8 +2,9 @@
 
 All back-end code is written in [Rust](https://rust-lang.org).
 
-- [Data Representation](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Representation)
 - [Infrastructure](https://github.com/NEU-DSG/dailp-encoding/wiki/Back-end-Infrastructure)
+- [Data Representation](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Representation)
+- [Data Migration](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Migration)
 
 ## Front-end
 
