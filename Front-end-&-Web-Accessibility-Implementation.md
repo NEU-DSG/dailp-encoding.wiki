@@ -2,7 +2,7 @@ Accessibility has proven to be a sticking point for developers getting oriented 
 
 ## Building Accessible Components
 
-In general, we use [Reakit](https://reakit.io) to build accessible React components.
+In general, we use [Reakit](https://reakit.io) to build React components.
 Reakit has several granular building blocks that handle basic accessibility concerns like focus management and screen-reader labeling.
 It also has higher level building blocks for things like [modal dialogs](https://reakit.io/docs/dialog/), [tab panels](https://reakit.io/docs/tab/), and [menus](https://reakit.io/docs/menu/) that are immediately more accessible than what we might build from scratch.
 
