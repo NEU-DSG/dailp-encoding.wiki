@@ -1,6 +1,6 @@
 ## Back-end
 
-All back-end code is written in [Rust](https://rust-lang.org).
+All back-end code is written in [Rust](https://rust-lang.org) because it focuses on type safety and compile-time program validation, allowing us to write robust code easily.
 
 - [Infrastructure](https://github.com/NEU-DSG/dailp-encoding/wiki/Back-end-Infrastructure)
 - [Data Representation](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Representation)
