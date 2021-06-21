@@ -52,7 +52,12 @@ Using Nix and NixOS secures many guarantees for a project.
 
 
 The following is my notes on several alternative data storage solutions we have considered and not used thus far.
-
+- [Online Linguistic Database](https://www.onlinelinguisticdatabase.org/)
+  - DAILP started out with the OLD, but we grew out of its limitations
+  - Oriented toward fieldwork, storing forms as an unstructured SQL table, leaving out tools necessary for dealing with structured historical texts and associated multimedia
+  - We don't get much out of [Dative](https://www.dative.ca/), a web GUI for managing OLD data, because it doesn't facilitate community collaboration.
+  - We do take inspiration from some of the internal structure of forms in OLD, since they are well thought out by a field linguist, but shift the focus to dealing with texts and connecting lexical sources together.
+  - Relies on a SQL database, carrying any benefits or caveats that may entail.
 - [ArangoDB](https://www.arangodb.com/): I have considered switching to ArangoDB because 
   - It is multi-model, natively supporting both nested document structures like MongoDB does, and graph relations, unique to this type of database. This could make modeling community contributions, collaboration, and word relationships easier than with MongoDB or Postgresql. 
   - ArangoDB does have less userbase, but it is very straightforward to learn once you understand MongoDB and are comfortable with JSON.
