@@ -1,4 +1,4 @@
-We currently store all of our data in JSON format on [MongoDB](https://www.mongodb.com/).
+We define our data structures in Rust code and store all of our data in JSON format on [MongoDB](https://www.mongodb.com/).
 
 ## Representation
 The schema for each data structure is defined in just one place by Rust code. All core data types are defined in a crate under the [`types` directory](https://github.com/NEU-DSG/dailp-encoding/tree/main/types).
