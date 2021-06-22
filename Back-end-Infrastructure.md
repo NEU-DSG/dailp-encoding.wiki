@@ -4,6 +4,7 @@ The back-end infrastructure for DAILP is built from a few different layers.
 
 - Data storage: [MongoDB](https://www.mongodb.com/) three-node replica set deployed on [AWS EC2](https://aws.amazon.com/ec2/)
 - Data access: [GraphQL](https://graphql.org/) server written in Rust deployed on [AWS Lambda](https://aws.amazon.com/lambda/)
+- Authentication: [AWS Cognito](https://aws.amazon.com/cognito/) user pool, allowing sign in and authenticated actions
 - Data migration: Rust code that runs in [GitHub Actions](https://github.com/NEU-DSG/dailp-encoding/actions) on-demand
 - Web hosting: [AWS Amplify](https://aws.amazon.com/amplify/) deployment
 
