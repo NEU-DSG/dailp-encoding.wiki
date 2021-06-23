@@ -6,3 +6,7 @@
 5. Each merge into `main` will deploy all infrastructure and code changes to `https://dev.dailp.northeastern.edu`
 6. Once the code in `main` is ready for production, make a GitHub release. Choose a version of this format `v1.0.0` following [Semantic Versioning](https://semver.org/) that increments on the previous release version. In the description, outline major changes since the last release.
 7. Once the release is published, the development deployment will be promoted to production at `https://dailp.northeastern.edu`.
+
+## Updated a Manuscript?
+
+Maintainers can trigger a new deploy of our data [here](https://github.com/NEU-DSG/dailp-encoding/actions/workflows/migrate-data.yml) and click "Run workflow". This process pulls in all of our annotated spreadsheets, puts them into our database and converts them to TEI. Then, the new data is published on the website. This process also happens automatically every time a code change is made on the `main` branch.
