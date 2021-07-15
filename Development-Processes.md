@@ -64,13 +64,13 @@ The following sections describe common practice in user experience design and so
 3. :tada: Follow the project management practices outlined above and the branching and deployment model outlined below.
 
 ## Branching Model and Deployments
-1. Each feature, bug fix, or change is built on a feature branch starting at `main`.
-2. When the changes are ready for review, make a Pull Request into the `main` branch.
-3. Several checks will run to confirm that the branch hasn't broken everything, and a front-end preview of the branch will be deployed.
-4. Once the PR has been reviewed, merge it with a merge commit into `main`
-5. Each merge into `main` will deploy all infrastructure and code changes to `https://dev.dailp.northeastern.edu`
-6. Once the code in `main` is ready for production, make a GitHub release. Choose a version of this format `v1.0.0` following [Semantic Versioning](https://semver.org/) that increments on the previous release version. In the description, outline major changes since the last release.
-7. Once the release is published, the development deployment will be promoted to production at `https://dailp.northeastern.edu`.
+1. :twisted_rightwards_arrows: Each feature, bug fix, or change is built on a feature branch starting at `main`.
+2. :gift: When the changes are ready for review, make a Pull Request into the `main` branch.
+3. :heavy_check_mark: Several checks will run to confirm that the branch hasn't broken everything, and a front-end preview of the branch will be deployed.
+4. :tada: Once the PR has been reviewed and approved, merge it with a merge commit into `main`
+5. :rocket: Each merge into `main` will deploy all infrastructure and code changes to `https://dev.dailp.northeastern.edu`
+6. :arrow_up: Once the code in `main` is ready for production, make a GitHub release. Choose a version of this format `v1.0.0` following [Semantic Versioning](https://semver.org/) that increments on the previous release version. In the description, outline major changes since the last release.
+7. :rocket: Once the release is published, the development deployment will be promoted to production at `https://dailp.northeastern.edu`.
 
 ## Updated a Manuscript?
 
