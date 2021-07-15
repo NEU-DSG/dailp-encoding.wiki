@@ -1,3 +1,68 @@
+## Project Planning, Monthly
+
+We follow this process at every project planning step.
+Project planning meetings should be about once a month.
+
+1. :pushpin: Identify goals and stakeholders for each major goal
+2. :pencil: Describe each goal with a broad paragraph
+3. :gear: Collect a rough estimate of effort from every team member that will be involved in achieving this goal
+4. :calendar: Define an ideal deadline for completion based on an aggregate of those estimates
+5. :pick: For the next goal to work on, meet as a team to outline more granular tasks to meet the goal.
+
+## Weekly Meeting
+
+We follow this process at every team meeting to keep all tasks up to date.
+
+### Work Done
+
+1. :clipboard: View the current project board
+2. :arrow_up: Go through each task that's newly finished, in review, or in progress.
+   For each one, the assigned team member should give an update on where they're at with it.
+3. :tada: If we need to make any final changes to the status of the past week's tasks, do this now.
+
+### Sprint Planning
+
+1. :clipboard: View the backlog of tasks associated with the currently in-progress goals.
+2. :sparkles: Ask every team member what they'd like to work on this week, pulling those tasks into the current project board.
+3. :pick: If any of these tasks are still nebulous or would take longer than a week, break them down into multiple more granular tasks.
+4. :paperclip: If possible, assign every task in the project board
+
+## Review
+
+We follow this process as needed for every task where review is possible.
+
+1. :stop_sign: When you feel finished or stuck on a task that you're assigned to, put it in review.
+2. :construction: Ask someone on the team to review your work that you think will give helpful constructive feedback or assistance.
+3. :paperclip: Assign them as reviewer to your task, and provide any links or details needed for review with the item itself.
+   This is better than sending it directly to your reviewer because you may need to call someone else in for assistance, or it may be helpful for management purposes to understand what resources connect to a particular task.
+4. :tada: Once they have reviewed your work, decide whether the task is now finished or needs more work.
+   If it requires more work, put it back in progress and keep going.
+   If it's finished, put it in done and move on to another task.
+
+## Development Process
+
+The following sections describe common practice in user experience design and software engineering for developing a project from start to finish.
+
+### Design
+
+1. :pushpin: Define your broad goal with a paragraph including: What is your solution? Who is it for? How does it compare to past solutions?
+2. :pencil: Elaborate your ideas as a functional specification, which includes non-functional requirements, user stories, user personas, functional requirements, and any other details that help you define the specifics of the problem and solution.
+   This document becomes the source of perspective that you should frequently refer to, asking questions like: Am I meeting the needs of all relevant users?
+3. :notebook_with_decorative_cover: Draft an initial prototype, ideally on paper, which focuses on experience and layout while ignoring aesthetics and graphic design.
+   It's easier to suspend disbelief on paper, but primitive greyscale digital drawings work too.
+4. :recycle: Continuously evaluate your designs according to common design heuristics, for example [Nielsen's heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/).
+5. :construction: Conduct usability evaluations where users in your target audience click/tap/navigate through your experience, talking through what they are doing. Conducting these evaluations effectively and ethically is an entire topic of discussion, so that'll be in another document.
+   Evaluate your designs with users early and often. You will never be completely confident in your design, especially without external feedback, so don't be afraid to share designs that you know have issues.
+6. :recycle: Repeat steps 3 through 5, iterating on your design in increasingly higher fidelity: paper drawings -> digital greyscale drawings -> interactive prototype with fixed paths -> interactive prototype with flexible paths -> actual implementation.
+7. :pencil: Document the changes made from each iteration to the next with justification and reference to some stage of evaluation or review.
+8. :tada: Once pieces of the design are solidified by sticking around for several iterations, those pieces are handed off for implementation. Ideally, continue to iterate on the design alongside implementation.
+
+### Implementation
+
+1. :pushpin: Define what tasks are needed to implement a particular design feature.
+2. :twisted_rightwards_arrows: If the task involves changes on the Git repository, then make a branch exclusively for working on this granular change.
+3. :tada: Follow the project management practices outlined above and the branching and deployment model outlined below.
+
 ## Branching Model and Deployments
 1. Each feature, bug fix, or change is built on a feature branch starting at `main`.
 2. When the changes are ready for review, make a Pull Request into the `main` branch.
