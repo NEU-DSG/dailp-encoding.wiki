@@ -6,7 +6,7 @@ Project planning meetings should be about once a month.
 1. :pushpin: Identify goals and stakeholders for each major goal
 2. :pencil: Describe each goal with a broad paragraph
 3. :gear: Collect a rough estimate of effort from every team member that will be involved in achieving this goal
-4. :calendar: Define an ideal deadline for completion based on an aggregate of those estimates
+4. :calendar: If possible, define an ideal deadline for completion based on an aggregate of those estimates
 5. :pick: For the next goal to work on, meet as a team to outline more granular tasks to meet the goal.
 
 ## Weekly Meeting
