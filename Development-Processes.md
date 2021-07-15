@@ -18,7 +18,7 @@ We follow this process at every team meeting to keep all tasks up to date.
 1. :clipboard: View the current project board
 2. :arrow_up: Go through each task that's newly finished, in review, or in progress.
    For each one, the assigned team member should give an update on where they're at with it.
-3. :tada: If we need to make any final changes to the status of the past week's tasks, do this now.
+3. :tada: Make final changes to the status of the past week's tasks.
 
 ### Sprint Planning
 
