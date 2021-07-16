@@ -1,4 +1,4 @@
-The following practices should help keep us organized as a team and maintain high communication, visibility, and review about our work. They are based on my experiences and common practice in highly collaborative engineering workplaces.
+The following practices should help keep us organized as a team and maintain high communication, visibility, and review about our work. They are based on my experiences with [Agile](https://www.atlassian.com/agile/project-management/project-management-intro), [Scrum](https://www.atlassian.com/agile/scrum), common practice in [Human-Computer Interaction](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction#Design) research.
 
 At a high level, everything we work on should pass through the following stages:
 ```
