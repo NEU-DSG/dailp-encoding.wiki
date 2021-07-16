@@ -1,4 +1,6 @@
-## Project Planning, Monthly
+The following practices should help keep us organized as a team and maintain high communication, visibility, and review about our work. They are based on my experiences and common practice in highly collaborative engineering workplaces.
+
+## Monthly Project Planning
 
 We follow this process at every project planning step.
 Project planning meetings should be about once a month.
