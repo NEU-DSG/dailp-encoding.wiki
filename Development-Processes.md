@@ -1,4 +1,4 @@
-The following practices should help keep us organized as a team and maintain high communication, visibility, and review about our work. They are based on my experiences with [Agile](https://www.atlassian.com/agile/project-management/project-management-intro), [Scrum](https://www.atlassian.com/agile/scrum), common practice in [Human-Computer Interaction](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction#Design) research.
+The following practices should help keep us organized as a team and maintain high communication, visibility, and review about our work. They are based on the values of [Agile](https://www.atlassian.com/agile/project-management/project-management-intro), [Scrum](https://www.atlassian.com/agile/scrum), and common practice in [Human-Computer Interaction](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction#Design) research.
 
 At a high level, everything we work may pass through the following stages. Things may also cycle back through a previous stage.
 ```
