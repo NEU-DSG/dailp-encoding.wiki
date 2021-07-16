@@ -31,6 +31,7 @@ This process augments the end of our team meetings where we discuss what's next.
 
 1. :clipboard: View the backlog of tasks associated with the currently in-progress goals.
 2. :sparkles: Ask every team member what they'd like to work on this week, pulling those tasks into the current project board.
+3. :art: If anyone wants to explore something new, make a new task for it.
 3. :pick: If any of these tasks are still nebulous or would take longer than a week, break them down into multiple more granular tasks.
 4. :paperclip: Assign every task in the project board. Even if we don't know who will work on it, we can assign an initial point of contact who will look into the issue and reassign if needed.
 
@@ -55,7 +56,7 @@ The following sections describe common practice in user experience design and so
 1. :pushpin: Define your broad goal with a paragraph including: What is your solution? Who is it for? How does it compare to past solutions?
 2. :pencil: Elaborate your ideas as a functional specification, which includes non-functional requirements, user stories, user personas, functional requirements, and any other details that help you define the specifics of the problem and solution.
    This document becomes the source of perspective that you should frequently refer to, asking questions like: Am I meeting the needs of all relevant users?
-3. :notebook_with_decorative_cover: Draft an initial prototype, ideally on paper, which focuses on experience and layout while ignoring aesthetics and graphic design.
+3. :art: Draft a prototype, ideally on paper, which focuses on experience and layout while ignoring aesthetics and graphic design.
    It's easier to suspend disbelief on paper, but primitive greyscale digital drawings work too.
 4. :recycle: Continuously evaluate your designs according to common design heuristics, for example [Nielsen's heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/).
 5. :construction: Conduct usability evaluations where users in your target audience click/tap/navigate through your experience, talking through what they are doing. Conducting these evaluations effectively and ethically is an entire topic of discussion, so that'll be in another document.
