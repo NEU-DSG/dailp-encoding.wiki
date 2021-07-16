@@ -14,7 +14,7 @@ Project planning meetings should be about once a month.
 2. :pencil: Describe each goal with a broad paragraph
 3. :gear: Collect a rough estimate of effort from every team member that will be involved in achieving this goal
 4. :calendar: If possible, define either an ideal deadline or total number of weeks based on an aggregate of the team estimates
-5. :pick: For the current goal to work on, meet as a team to outline more granular tasks to meet the goal. These may still be pretty broad to be broken down later. Each task should be associated with one or more specific goals, such that when all tasks associated with a goal are complete, then ideally the goal can be considered achieved.
+5. :pick: For the current goal to work on, meet as a team to outline more granular tasks to meet the goal. These may still be pretty broad to be broken down later. Each task should be associated with one or more specific goals, such that when all tasks associated with a goal are complete, then the goal is considered achieved.
 
 ## Weekly Meeting
 
