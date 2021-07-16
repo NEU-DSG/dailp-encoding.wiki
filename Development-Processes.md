@@ -1,5 +1,10 @@
 The following practices should help keep us organized as a team and maintain high communication, visibility, and review about our work. They are based on my experiences and common practice in highly collaborative engineering workplaces.
 
+At a high level, everything we work on should pass through the following stages:
+```
+Project Planning -> Weekly Planning -> Design -> Review -> Implementation -> Review
+```
+
 ## Monthly Project Planning
 
 We follow this process at every project planning step.
@@ -25,7 +30,7 @@ This process is an enhancement of our current practice of giving updates from a 
 3. :pick: If a task hasn't changed status in the past week, consider breaking it into multiple smaller tasks.
 4. :tada: Make final changes to the status of the past week's tasks.
 
-### Sprint Planning
+### Planning
 
 This process augments the end of our team meetings where we discuss what's next. Ideally, everything that anyone is working on is explicitly tracked for us all to see.
 
