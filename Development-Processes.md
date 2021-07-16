@@ -17,17 +17,22 @@ We follow this process at every team meeting to keep all tasks up to date.
 
 ### Work Done
 
+This process is an enhancement of our current practice of giving updates from a rolling agenda. Here, each update must have an associated task tracked for the whole team to see its progress.
+
 1. :clipboard: View the current project board
 2. :arrow_up: Go through each task that's newly finished, in review, or in progress.
    For each one, the assigned team member should give an update on where they're at with it.
-3. :tada: Make final changes to the status of the past week's tasks.
+3. :pick: If a task hasn't changed status in the past week, consider breaking it into multiple smaller tasks.
+4. :tada: Make final changes to the status of the past week's tasks.
 
 ### Sprint Planning
+
+This process augments the end of our team meetings where we discuss what's next. Ideally, everything that anyone is working on is explicitly tracked for us all to see.
 
 1. :clipboard: View the backlog of tasks associated with the currently in-progress goals.
 2. :sparkles: Ask every team member what they'd like to work on this week, pulling those tasks into the current project board.
 3. :pick: If any of these tasks are still nebulous or would take longer than a week, break them down into multiple more granular tasks.
-4. :paperclip: If possible, assign every task in the project board
+4. :paperclip: Assign every task in the project board. Even if we don't know who will work on it, we can assign an initial point of contact who will look into the issue and reassign if needed.
 
 ## Review
 
@@ -43,7 +48,7 @@ We follow this process as needed for every task where review is possible.
 
 ## Development Process
 
-The following sections describe common practice in user experience design and software engineering for developing a project from start to finish.
+The following sections describe common practice in user experience design and software engineering for developing a project from start to finish. The project management practices described above should be weaved throughout.
 
 ### Design
 
@@ -61,11 +66,6 @@ The following sections describe common practice in user experience design and so
 
 ### Implementation
 
-1. :pushpin: Define what tasks are needed to implement a particular design feature.
-2. :twisted_rightwards_arrows: If the task involves changes on the Git repository, then make a branch exclusively for working on this granular change.
-3. :tada: Follow the project management practices outlined above and the branching and deployment model outlined below.
-
-## Branching Model and Deployments
 1. :twisted_rightwards_arrows: Each feature, bug fix, or change is built on a feature branch starting at `main`.
 2. :gift: When the changes are ready for review, make a Pull Request into the `main` branch.
 3. :heavy_check_mark: Several checks will run to confirm that the branch hasn't broken everything, and a front-end preview of the branch will be deployed.
