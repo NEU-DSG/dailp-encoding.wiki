@@ -25,20 +25,22 @@ We follow this process at every team meeting to keep all tasks up to date.
 This process is an enhancement of our current practice of giving updates from a rolling agenda. Here, each update must have an associated task tracked for the whole team to see its progress.
 
 1. :clipboard: View the current project board
-2. :arrow_up: Go through each task that's newly finished, in review, or in progress.
+2. :arrow_up: Go through each task that's newly done, in review, or in progress.
    For each one, the assigned team member should give an update on where they're at with it.
-3. :pick: If a task hasn't changed status in the past week, consider breaking it into multiple smaller tasks.
-4. :tada: Make final changes to the status of the past week's tasks.
+3. :paperclip: If a task needs a reviewer, assign one now.
+4. :pick: If a task hasn't changed status in the past week, consider breaking it into multiple smaller tasks.
+5. :tada: Make final changes to the status of the past week's tasks.
 
 ### Planning
 
 This process augments the end of our team meetings where we discuss what's next. Ideally, everything that anyone is working on is explicitly tracked for us all to see.
 
 1. :clipboard: View the backlog of tasks associated with the currently in-progress goals.
-2. :sparkles: Ask every team member what they'd like to work on this week, pulling those tasks into the current project board.
+2. :sparkles: Ask every team member what they'd like to work on this week, pulling those tasks into `UP NEXT`. Aim to only pull new tasks into `UP NEXT` at the weekly planning meeting.
 3. :art: If anyone wants to explore something new, make a new task for it.
 3. :pick: If any of these tasks are still nebulous or would take longer than a week, break them down into multiple more granular tasks.
 4. :paperclip: Assign every task in the project board. Even if we don't know who will work on it, we can assign an initial point of contact who will look into the issue and reassign if needed.
+
 
 ## Review
 
