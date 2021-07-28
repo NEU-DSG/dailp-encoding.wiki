@@ -10,7 +10,7 @@ Currently, audio files can be collected using other recording methods or collect
 Currently we are using Praat to segment audio by story and word. We use a TextGrid annotation with two layers, one for the story within a recording and one for glossing individual words. These timestamps will be used to associate segments of recordings with data in the DAILP database, and can be expanded to include morphemes, correlations to source syllabary text, and any other isolatable audio we may want in the future. 
 
 # Archiving
-All audio recordings of manuscripts and the corresponding annotations are saved in the DAILP Audio Manuscript Readings folder on the DRS. All files associated with a document should be in a collection named with this schema:
+All audio recordings of manuscripts and the corresponding annotations are saved in the [DAILP Audio Manuscript Readings folder on the DRS](https://repository.library.northeastern.edu/collections/neu:ww72bh375). All files associated with a document should be in a collection named with this schema:
 
 `[Document ID]-[Document Title]`
 
