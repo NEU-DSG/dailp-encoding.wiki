@@ -12,7 +12,7 @@ Currently we are using Praat to segment audio by story and word. We use a TextGr
 # Archiving
 All audio recordings of manuscripts and the corresponding annotations are saved in the [DAILP Audio Manuscript Readings folder on the DRS](https://repository.library.northeastern.edu/collections/neu:ww72bh375). All files associated with a document should be in a collection named with this schema:
 
-`[Document ID]-[Document Title]`
+    [Document ID]-[Document Title]
 
 Additionally, metadata should be added describing the collection, including a document thumbnail and a brief description of the document, the recording process, and the annotation process.
 
@@ -27,7 +27,7 @@ The first recording was annotated on September 9, 2021 and the second recording 
 
 Within each folder, there should be at least one audio file present. Each audio file should follow the naming scheme:
 
-`[Document ID]-[Document Title]-pp[Page number]`
+    [Document ID]-[Document Title]-pp[Page number].wav
 
 Metadata describing the recording medium and speaker, and the person responsible for recording should also be included. Additional information about the recording and annotation process is encouraged but not required. 
 
@@ -53,7 +53,7 @@ Subjects and keywords:
 
 The annotation file should be named the same as the audio file entry:
 
-`[Document ID]-[Document Title]-pp[Page number]`
+    [Document ID]-[Document Title]-pp[Page number]
 
 Similarly, the metadata should reflect the annotator and contain relevant keywords.
 
