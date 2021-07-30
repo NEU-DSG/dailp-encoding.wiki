@@ -8,7 +8,7 @@ This page provides a broad description of DAILP's data annotation and analysis p
 DAILP's manuscript annotation and analysis process seeks to enrich a manuscript and to more closely connect the original manuscript to the document-level English translation for use by Cherokee community members on the DAILP site. This had been done by creating an interlinear glossed text, containing a transcription of the source syllabary layer, a transliteration into a pedagogical orthography called Simple Phonetics, a more complex sound layer (called the Phonemic layer), a word parts layer (also called the morphemic layer), a grammar layer (also called the morpheme gloss layer), the word-by-word English translation, and additional commentary for each word. This analysis and annotation is the source of the data used on the DAILP website and exposed on DAILP's API.
 
 
-Read More ➡️
+[Read More ➡️](https://github.com/NEU-DSG/dailp-encoding/wiki/Manuscript-Annotation-and-Analysis)
 
 ***
 # Audio Recordings
