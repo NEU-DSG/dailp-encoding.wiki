@@ -75,11 +75,23 @@ Meanings: they (pl.)-Cherokee
 These parts and their meaning are useful to Cherokee language learners and help annotators and readers better understand the meaning of a single word in a document, shown in the word-by-word translation.
 
 ## Word-by-Word Translation
-> ⚠️ This section is currently under construction! ⚠️
 The word-by-word translation bridges the gap between the free translation and the word-for-word analysis.
+This layer builds on information in the free translation and words available in Cherokee dictionaries, word lists, and grammars. Additionally, these meanings can be adjusted based on the analysis done in the word parts sections.
+In the example used in the previous sections, the word meaning may look like this:
+
+```
+Word parts: anii-jalagi
+Parts Meaning: they (pl.)-Cherokee
+Word Translation: Cherokees
+```
+In this case, the word-for-word translation is very close to the word parts meaning since the two both highlight the meaning of a full word. The main difference is the focus of each analysis, with the word-for-word translation communicating the main idea of the Cherokee word and the parts showing how the word-for-word meaning is built by different pieces.
+
+Word meanings can be found in a number of standard reference sources, although DAILP gives a degree of preference to Durbin Feeling's Cherokee–English Dictionary. A list of [all grammar and vocabulary resources](https://dailp.northeastern.edu/sources) used in annotation and analysis can be found on the DAILP website.
 
 ## Commentary
-> ⚠️ This section is currently under construction! ⚠️
+The commentary layer currently includes information about what language resource(s) aided in creating the word-for-word meaning and word parts meaning for a word. The commentary layer can also show a note about a word, which appears as an information bubble on the DAILP site.
+
+In the near future, this commentary will be expanded, allowing Cherokees to add their own stories, questions, and comments about different parts of a document.
 
 # Storage and Archiving
 > ⚠️ This section is currently under construction! ⚠️
