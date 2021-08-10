@@ -19,7 +19,8 @@ Source
 ```
 
 # Creating an Interlinear Gloss
-Once DAILP has access to a manuscript image and a free translation for a document, the annotation process can begin. Minimally, an annotation for a word should follow the template below:
+Once DAILP has access to a manuscript image and a free translation for a document, the annotation process can begin. 
+An annotation for a word should follow the template below:
 
 ```
 Syllabary Layer
@@ -29,16 +30,16 @@ Word Part Meanings (Morpheme gloss)
 Word Translation
 ```
 
-Maximally annotated forms can also have a romanized form, a detailed sound form (phonemic layer), and commentary:
+Additional optional information about a romanized form, a detailed sound form (phonemic layer), and commentary can be added to a word in a document. With these additions, a word can include all of the following information (optional items are marked with a star *):
 ```
 Syllabary Layer
-Romanization
+* Romanization
 Simple Phonetics
-Detailed Sound (Phonemic Layer)
+* Detailed Sound (Phonemic Layer)
 Word Parts (Morpheme break)
 Word Part Meanings (Morpheme gloss)
 Word Translation
-Commentary
+* Commentary
 ```
 Currently, all annotation data is input and stored on Google Drive, then [migrated to the DAILP database](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Migration).
 
