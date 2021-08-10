@@ -1,10 +1,13 @@
 # Overview
 Currently, DAILP's audio data processes begins data collection and recording over Zoom, followed by encoding and segmenting using Praat, and ending with archiving in the DSG Digital Repository Service (DRS). Over the next three months, archived audio segments will be attached to entries in the DAILP database and displayed publicly on the DAILP website.
 
+# Before Recording
+The document recording process can begin with any document DAILP has access to, provided the document has at least a syllabary transcription and a free translation. From here, there is a brief period where the translation team can highlight words or passages to present to our translation team during document recording sessions. Once these two steps are complete, a document can be queued for recording.
+
 # Data Collection and Recording
 Currently, audio recording is performed using Zoom meeting recordings. Before beginning the recording call, Zoom is configured so that recordings are saved locally and, since we are not including video at this time, an audio only file is saved. Once saved locally from zoom, the files are converted to .WAV files to enter segmenting and encoding.
 
-Currently, audio files can be collected using other recording methods or collected from other sources so long as the files can be converted to the .WAV format for segmenting and encoding.
+Audio files can be collected using other recording methods or collected from other sources so long as the files can be converted to the .WAV format for segmenting and encoding.
 
 # Segmenting and Encoding
 Currently we are using Praat to segment audio by story and word. We use a TextGrid annotation with two layers, one for the story within a recording and one for glossing individual words. These timestamps will be used to associate segments of recordings with data in the DAILP database, and can be expanded to include morphemes, correlations to source syllabary text, and any other isolatable audio we may want in the future. 
@@ -57,3 +60,5 @@ The annotation file should be named the same as the audio file entry:
 
 Similarly, the metadata should reflect the annotator and contain relevant keywords.
 
+# Migration
+Once a recording and its segmentation is loaded into DSG, it can enter our [data migration process](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Migration), where document-length audio will be associated with an `[AnnotatedDocument](https://dailp.northeastern.edu/rustdoc/dailp/struct.AnnotatedDoc.html)`'s `meta` field and audio segments will be associated with an `[AnnotatedForm](https://dailp.northeastern.edu/rustdoc/dailp/struct.AnnotatedForm.html)`. From here, both sections of documents and whole documents can be played on the DAILP site, although this feature is still in development.
