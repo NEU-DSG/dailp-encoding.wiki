@@ -95,5 +95,4 @@ The commentary layer currently includes information about what language resource
 In the near future, this commentary will be expanded, allowing Cherokees to add their own stories, questions, and comments about different parts of a document.
 
 # Storage and Archiving
-> ⚠️ This section is currently under construction! ⚠️
-
+As of now, annotations are made in a Google Sheets template and stored in Google Drive. From here, the data can be [migrated](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Migration) to the DAILP database and exposed via a [GraphQL endpoint](https://dailp.northeastern.edu/graphql), which provides data for the [DAILP website](https://dailp.northeastern.edu).
