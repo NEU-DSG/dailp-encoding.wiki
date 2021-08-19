@@ -1,6 +1,6 @@
 The following practices should help keep us organized as a team and maintain high communication, visibility, and review about our work. They are based on the values of [Agile](https://www.atlassian.com/agile/project-management/project-management-intro), [Scrum](https://www.atlassian.com/agile/scrum), and common practice in [Human-Computer Interaction](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction#Design) research.
 
-At a high level, everything we work may pass through the following stages. Things may also cycle back through a previous stage.
+At a high level, all of our work may pass through the following stages. Things may also cycle back through a previous stage.
 ```
 Project Planning -> Weekly Planning -> Design -> Review -> Implementation -> Review
 ```
@@ -66,9 +66,9 @@ The following sections describe common practice in user experience design and so
 3. :art: Draft a prototype, ideally on paper, which focuses on experience and layout while ignoring aesthetics and graphic design.
    It's easier to suspend disbelief on paper, but primitive greyscale digital drawings work too.
 4. :recycle: Continuously evaluate your designs according to common design heuristics, for example [Nielsen's heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/).
-5. :construction: Conduct usability evaluations where users in your target audience click/tap/navigate through your experience, talking through what they are doing. Conducting these evaluations effectively and ethically is an entire topic of discussion, so that'll be in another document.
+5. :construction: Conduct usability evaluations where users in your target audience click/tap/navigate through your experience, talking through what they are doing. Conducting these evaluations effectively and ethically is a separate topic of discussion.
    Evaluate your designs with users early and often. You will never be completely confident in your design, especially without external feedback, so don't be afraid to share designs that you know have issues.
-6. :recycle: Repeat steps 3 through 5, iterating on your design in increasingly higher fidelity: paper drawings -> digital greyscale drawings -> interactive prototype with fixed paths -> interactive prototype with flexible paths -> actual implementation.
+6. :recycle: Repeat steps 3 through 5, iterating on your design in increasingly higher fidelity: paper drawings -> digital greyscale drawings -> interactive prototype built with static images (e.g. PowerPoint) -> actual implementation.
 7. :pencil: Document the changes made from each iteration to the next with justification and reference to some stage of evaluation or review.
 8. :tada: Once pieces of the design are solidified by sticking around for several iterations, those pieces are handed off for implementation. Ideally, continue to iterate on the design alongside implementation.
 
