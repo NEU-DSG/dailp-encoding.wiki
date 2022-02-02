@@ -82,6 +82,21 @@ The following sections describe common practice in user experience design and so
 6. :arrow_up: Once the code in `main` is ready for production, make a GitHub release. Choose a version of this format `v1.0.0` following [Semantic Versioning](https://semver.org/) that increments on the previous release version. In the description, outline major changes since the last release.
 7. :rocket: Once the release is published, the development deployment will be promoted to production at `https://dailp.northeastern.edu`.
 
+### Creating a Pull Request
+1. Push your code to a non-main branch, like `some-cool-feature`
+2. Create a new pull request in GitHub
+3. If there's a Jira ticket associated with your work, add it to the PR title. For example, `[DP-111] Enable PostCSS auto-prefixing`
+4. Describe the changes in the PR body and add screenshots if applicable
+
+### Reviewing Code
+1. Look through the code on GitHub or locally
+2. If changes are front-end only, evaluate the preview deployment
+3. If the PR includes back-end changes, check out the branch locally
+4. Run the full stack locally against this new branch
+5. Check all changed features and compare against the goal for the ticket
+6. Leave comments on the PR
+7. Approve the PR once you feel like all actionable feedback has been addressed
+
 ## Updated a Manuscript?
 
 Maintainers can trigger a new deploy of our data [here](https://github.com/NEU-DSG/dailp-encoding/actions/workflows/migrate-data.yml) and click "Run workflow". This process pulls in all of our annotated spreadsheets, puts them into our database and converts them to TEI. Then, the new data is published on the website. This process also happens automatically every time a code change is made on the `main` branch.
