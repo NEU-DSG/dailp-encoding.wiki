@@ -52,6 +52,7 @@ We want to be organized as a team and maintain high communication, visibility, a
 - Always format your code before requesting a review.
   Having to comment about white-space and formatting is a waste of your reviewers time. [prettier](https://prettier.io/) for TypeScript, [rustfmt](https://github.com/rust-lang/rustfmt) for Rust.
 - Include screenshots of front-end changes, or at least instructions for how to verify changed functionality in the preview deployment. For example, "go to page X and click button Y to see the new feature".
+- If you come to a conclusion about some code review in a live conversation, try to briefly record the outcome on GitHub.
 
 ## Monthly Project Planning
 
