@@ -47,7 +47,7 @@ We want to be organized as a team and maintain high communication, visibility, a
 ### Code Review Expectations
 - Acknowledge all comments on your PRs as you read them.
   A response is best, but even a simple emoji reaction is better than nothing.
-- Respond to requests for review or review comments within 1-2 days.
+- Respond to requests for review or review comments within 1-2 days. If you _cannot_, let the PR author know when you'll get to it.
 - If you don't understand a comment, respond with a question.
 - Always format your code before requesting a review.
   Having to comment about white-space and formatting is a waste of your reviewers time. [prettier](https://prettier.io/) for TypeScript, [rustfmt](https://github.com/rust-lang/rustfmt) for Rust.
