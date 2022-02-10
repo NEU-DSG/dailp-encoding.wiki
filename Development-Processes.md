@@ -1,9 +1,57 @@
-The following practices should help keep us organized as a team and maintain high communication, visibility, and review about our work. They are based on the values of [Agile](https://www.atlassian.com/agile/project-management/project-management-intro), [Scrum](https://www.atlassian.com/agile/scrum), and common practice in [Human-Computer Interaction](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction#Design) research.
+We want to be organized as a team and maintain high communication, visibility, and review in our work. We draw from some values of [Agile](https://www.atlassian.com/agile/project-management/project-management-intro), [Scrum](https://www.atlassian.com/agile/scrum), and common practice in [Human-Computer Interaction](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction#Design) research.
 
-At a high level, all of our work may pass through the following stages. Things may also cycle back through a previous stage.
-```
-Project Planning -> Weekly Planning -> Design -> Review -> Implementation -> Review
-```
+## Development Process
+
+### Design
+
+1. :pushpin: Define your broad goal with a paragraph including:
+   + What is your solution?
+   + Who is it for?
+   + How does it compare to existing solutions?
+2. :pencil: Elaborate your ideas as a functional specification, which includes non-functional requirements, user stories, user personas, functional requirements, and any other details that help you define the specifics of the problem and solution.
+   This document becomes the source of perspective that you should frequently refer to, asking questions like: Am I meeting the needs of all relevant users?
+3. :art: Draft a prototype, ideally on paper, which focuses on experience and layout while ignoring aesthetics and graphic design.
+   It's easier to suspend disbelief on paper, but primitive greyscale digital drawings work too.
+4. :recycle: Continuously evaluate your designs according to common design heuristics, for example [Nielsen's heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/).
+5. :construction: Conduct usability evaluations where users in your target audience click/tap/navigate through your experience, talking through what they are doing. Conducting these evaluations effectively and ethically is a separate topic of discussion.
+   Evaluate your designs with users early and often. You will never be completely confident in your design, especially without external feedback, so don't be afraid to share designs that you know have issues.
+6. :recycle: Repeat steps 3 through 5, iterating on your design in increasingly higher fidelity: paper drawings -> digital greyscale drawings -> interactive prototype built with static images (e.g. PowerPoint) -> actual implementation.
+7. :pencil: Document the changes made from each iteration to the next with justification and reference to some stage of evaluation or review.
+8. :tada: Once pieces of the design are solidified by sticking around for several iterations, those pieces are handed off for implementation. Ideally, continue to iterate on the design alongside implementation.
+
+### Implementation
+
+1. :twisted_rightwards_arrows: Each feature, bug fix, or change is built on a feature branch starting at `main`.
+2. :gift: When the changes are ready for review, make a Pull Request into the `main` branch.
+3. :heavy_check_mark: Several checks will run to confirm that the branch hasn't broken everything, and a front-end preview of the branch will be deployed.
+4. :tada: Once the PR has been reviewed and approved, merge it with a merge commit into `main`
+5. :rocket: Each merge into `main` will deploy all infrastructure and code changes to `https://dev.dailp.northeastern.edu`
+6. :arrow_up: Once the code in `main` is ready for production, make a GitHub release. Choose a version of this format `v1.0.0` following [Semantic Versioning](https://semver.org/) that increments on the previous release version. In the description, outline major changes since the last release.
+7. :rocket: Once the release is published, the development deployment will be promoted to production at `https://dailp.northeastern.edu`.
+
+### Creating a Pull Request
+1. Push your code to a non-main branch, like `some-cool-feature`
+2. Create a new pull request in GitHub
+3. If there's a Jira ticket associated with your work, add it to the PR title. For example, `[DP-111] Enable PostCSS auto-prefixing`
+4. Describe the changes in the PR body and add screenshots if applicable
+
+### Reviewing Code
+1. Look through the code on GitHub or locally
+2. If changes are front-end only, evaluate the preview deployment
+3. If the PR includes back-end changes, check out the branch locally
+4. Run the full stack locally against this new branch
+5. Check all changed features and compare against the goal for the ticket
+6. Leave comments on the PR
+7. Approve the PR once you feel like all actionable feedback has been addressed
+
+### Code Review Expectations
+- Acknowledge all comments on your PRs as you read them.
+  A response is best, but even a simple emoji reaction is better than nothing.
+- Respond to requests for review or review comments within 1-2 days.
+- If you don't understand a comment, respond with a question.
+- Always format your code before requesting a review.
+  Having to comment about white-space and formatting is a waste of your reviewers time. [prettier](https://prettier.io/) for TypeScript, [rustfmt](https://github.com/rust-lang/rustfmt) for Rust.
+- Include screenshots of front-end changes, or at least instructions for how to verify changed functionality. For example, "go to page X and click button Y to see the new feature".
 
 ## Monthly Project Planning
 
@@ -53,49 +101,6 @@ We follow this process as needed for every task where review is possible.
 4. :tada: Once they have reviewed your work, decide whether the task is now finished or needs more work.
    If it requires more work, put it back in progress and keep going.
    If it's finished, put it in done and move on to another task.
-
-## Development Process
-
-The following sections describe common practice in user experience design and software engineering for developing a project from start to finish. The project management practices described above should be weaved throughout.
-
-### Design
-
-1. :pushpin: Define your broad goal with a paragraph including: What is your solution? Who is it for? How does it compare to past solutions?
-2. :pencil: Elaborate your ideas as a functional specification, which includes non-functional requirements, user stories, user personas, functional requirements, and any other details that help you define the specifics of the problem and solution.
-   This document becomes the source of perspective that you should frequently refer to, asking questions like: Am I meeting the needs of all relevant users?
-3. :art: Draft a prototype, ideally on paper, which focuses on experience and layout while ignoring aesthetics and graphic design.
-   It's easier to suspend disbelief on paper, but primitive greyscale digital drawings work too.
-4. :recycle: Continuously evaluate your designs according to common design heuristics, for example [Nielsen's heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/).
-5. :construction: Conduct usability evaluations where users in your target audience click/tap/navigate through your experience, talking through what they are doing. Conducting these evaluations effectively and ethically is a separate topic of discussion.
-   Evaluate your designs with users early and often. You will never be completely confident in your design, especially without external feedback, so don't be afraid to share designs that you know have issues.
-6. :recycle: Repeat steps 3 through 5, iterating on your design in increasingly higher fidelity: paper drawings -> digital greyscale drawings -> interactive prototype built with static images (e.g. PowerPoint) -> actual implementation.
-7. :pencil: Document the changes made from each iteration to the next with justification and reference to some stage of evaluation or review.
-8. :tada: Once pieces of the design are solidified by sticking around for several iterations, those pieces are handed off for implementation. Ideally, continue to iterate on the design alongside implementation.
-
-### Implementation
-
-1. :twisted_rightwards_arrows: Each feature, bug fix, or change is built on a feature branch starting at `main`.
-2. :gift: When the changes are ready for review, make a Pull Request into the `main` branch.
-3. :heavy_check_mark: Several checks will run to confirm that the branch hasn't broken everything, and a front-end preview of the branch will be deployed.
-4. :tada: Once the PR has been reviewed and approved, merge it with a merge commit into `main`
-5. :rocket: Each merge into `main` will deploy all infrastructure and code changes to `https://dev.dailp.northeastern.edu`
-6. :arrow_up: Once the code in `main` is ready for production, make a GitHub release. Choose a version of this format `v1.0.0` following [Semantic Versioning](https://semver.org/) that increments on the previous release version. In the description, outline major changes since the last release.
-7. :rocket: Once the release is published, the development deployment will be promoted to production at `https://dailp.northeastern.edu`.
-
-### Creating a Pull Request
-1. Push your code to a non-main branch, like `some-cool-feature`
-2. Create a new pull request in GitHub
-3. If there's a Jira ticket associated with your work, add it to the PR title. For example, `[DP-111] Enable PostCSS auto-prefixing`
-4. Describe the changes in the PR body and add screenshots if applicable
-
-### Reviewing Code
-1. Look through the code on GitHub or locally
-2. If changes are front-end only, evaluate the preview deployment
-3. If the PR includes back-end changes, check out the branch locally
-4. Run the full stack locally against this new branch
-5. Check all changed features and compare against the goal for the ticket
-6. Leave comments on the PR
-7. Approve the PR once you feel like all actionable feedback has been addressed
 
 ## Updated a Manuscript?
 
