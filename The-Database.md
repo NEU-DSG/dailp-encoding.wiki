@@ -15,7 +15,7 @@ From there, you can run queries on demand, for example this will show you all in
 select * from document;
 ```
 
-To examine what columns, constraints, and indexes the `document` table has, you can write this:
+To examine what columns, constraints, and indexes the `document` table has, you can ask postgres to "describe" it:
 
 ```sql
 \d document
