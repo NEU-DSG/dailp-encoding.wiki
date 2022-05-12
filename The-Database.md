@@ -6,7 +6,7 @@ If you're running it for the first time or there have been recent schema changes
 Once you have the database running, you can start an interactive SQL session with:
 
 ```sh
-psql -h localhost -d dailp
+psql $DATABASE_URL
 ```
 
 From there, you can run queries on demand, for example this will show you all information about all documents:
