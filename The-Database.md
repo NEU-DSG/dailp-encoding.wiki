@@ -24,7 +24,7 @@ To examine what columns, constraints, and indexes the `document` table has, you 
 You may also want to write some query in a file (let's say `my_query.sql`), you can run it against the database like so:
 
 ```sh
-psql -d dailp -f my_query.sql
+psql $DATABASE_URL -f my_query.sql
 ```
 
 ## Where is our SQL?
