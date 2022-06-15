@@ -56,7 +56,8 @@ We want to be organized as a team and maintain high communication, visibility, a
 
 ## Monthly Project Planning
 
-We follow this process at every project planning step.
+Disclaimer: This is an ideal and not exactly what we do right now.
+
 Project planning meetings should be about once a month.
 
 1. :pushpin: Identify goals and stakeholders for each major goal
@@ -67,7 +68,8 @@ Project planning meetings should be about once a month.
 
 ## Weekly Meeting
 
-We follow this process at every team meeting to keep all tasks up to date.
+Disclaimer: This is an ideal and not exactly what we do right now.
+We could follow this process at every team meeting to keep all tasks up to date.
 
 ### Work Done
 
