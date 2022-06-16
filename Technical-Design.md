@@ -8,9 +8,10 @@ All back-end code is written in [Rust](https://rust-lang.org) because it focuses
 
 ## Front-end
 
-The front-end is written in [TypeScript](https://www.typescriptlang.org/), built with [React](https://reactjs.org/) and [Gatsby](https://www.gatsbyjs.com/).
+The front-end is written in [TypeScript](https://www.typescriptlang.org/), built with [React](https://reactjs.org/) and [vite-plugin-ssr](https://vite-plugin-ssr.com/).
 
 - [Accessibility guidelines](https://github.com/NEU-DSG/dailp-encoding/wiki/Front-end-&-Web-Accessibility-Implementation)
+- Use [reakit](https://reakit.io/docs/get-started/) components when possible
 
 ## Development Resources
 Here are a few resources that may be helpful during development or if you just want to explore the technical details of the project.
