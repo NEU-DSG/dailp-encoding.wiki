@@ -13,8 +13,8 @@ A good mantra to follow is:
 
 > If it *can* be done with CSS, then it *should* be done with CSS.
 
-We stick to this philosophy because CSS is wicked fast and [emotion](https://emotion.sh/docs/introduction) provides us with powerful styling tools that incur little runtime performance loss compared to vanilla CSS.
-Look [here](https://emotion.sh/docs/object-styles) to get a basic feel for how styling with emotion works.
+We stick to this philosophy because CSS is wicked fast and [vanilla-extract](https://vanilla-extract.style/) provides us with powerful styling tools that incur no runtime performance loss compared to vanilla CSS.
+[Look here](https://vanilla-extract.style/documentation/styling-api/) to get a basic feel for how styling with emotion works.
 
 ### Hover
 
