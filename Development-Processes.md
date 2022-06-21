@@ -2,6 +2,9 @@ We want to be organized as a team and maintain high communication, visibility, a
 
 ## Development Process
 
+### Writing Code
+- Always run the relevant code formatter on your changes before committing them. TypeScript = `prettier`, Rust = `rustfmt`/`cargo fmt`, SQL = `sqlfluff`
+
 ### Design
 
 1. :pushpin: Define your broad goal with a paragraph including:
