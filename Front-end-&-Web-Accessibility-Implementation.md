@@ -1,6 +1,6 @@
-Accessibility has proven to be a sticking point for developers getting oriented on the front-end of this project. Accessibility is commonly overlooked or insufficient partly because it has a broad definition: easy to access and use for people of all abilities. On the web, basic things to consider are using [the relevant ARIA tags](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA), making all information/functionality accessible by both keyboard and mouse, and ensuring high contrast. For designing accessible web UI, check out [this list of resources and tips](https://github.com/NEU-DSG/dailp-encoding/wiki/Web-Design-Resources).
-
 ## Building Accessible Components
+
+Accessibility has proven to be a sticking point for developers getting oriented on the front-end of this project. Accessibility is commonly overlooked or insufficient partly because it has a broad definition: easy to access and use for people of all abilities. On the web, basic things to consider are using [the relevant ARIA tags](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA), making all information/functionality accessible by both keyboard and mouse, and ensuring high contrast. For designing accessible web UI, check out [this list of resources and tips](https://github.com/NEU-DSG/dailp-encoding/wiki/Web-Design-Resources).
 
 In general, we use [Reakit](https://reakit.io) to build React components.
 Reakit has several granular building blocks that handle basic accessibility concerns like focus management and screen-reader labeling.
@@ -34,3 +34,11 @@ This prevents weird styling behavior on mobile, where using `:hover` without the
 Generally speaking, this isn't what we want and leaves users with the impression that there's an emulated mouse controlled by their taps.
 Instead, we want our default styles to always apply on devices which don't have hover capabilities, like mobile devices.
 Then, on those that *do*, like the desktop, we have specialized `:hover` styles.
+
+## React Context
+
+When creating a new React context to store global state, there are a few guidelines to consider.
+
+- Put the context object in a new file and call it `XContext` where X names the state, along with a provider component `XProvider` and one or more hooks that allow components to consume/affect the state.
+- Never export `XContext` itself, put all direct usage of it in the same file.
+- If the context interacts with an external system like cookies, local storage, or a 3rd party API then encapsulate as much direct usage of that system into the provider itself to avoid leaking implementation details.
