@@ -82,7 +82,14 @@ const myStyle = style({
 
 ### SQL
 - Code is formatted with `sqlfluff fix types/queries` in the root folder
+- Table names are singular nouns, i.e. `word`, `document`, `edited_collection`
 - Use all lowercase for everything, including keywords like `select`, `where, `join`, etc.
 - Always specify the type of join you're using. e.g. `inner join` instead of shortcut `join`
 - When you use a join, fully specify all column selections by table name. For example, if I use a join to access both `document` and `word` tables, never use plain `index_in_document` to refer to that column. Use `word.index_in_document` instead, even when there isn't a name conflict between the tables.
 - Use standard SQL by default and when possible, but dip into Postgres extensions when convenient
+- Never ever edit database migrations that are already merged to main and applied on live deployments. We always have to make new migration files for new changes, because postgres skips completed migrations based on the file name and our migration process will fail if an existing migration is edited
+- Almost always use an `autouuid` for primary keys. This is a ["surrogate" key](https://www.geeksforgeeks.org/surrogate-key-in-dbms/) when we might also have a "natural" key in a separate unique column.
+```sql
+id autouuid primary key,
+slug text unique,
+```
