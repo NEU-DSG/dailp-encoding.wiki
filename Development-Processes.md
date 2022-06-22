@@ -32,31 +32,6 @@ We want to be organized as a team and maintain high communication, visibility, a
 6. :arrow_up: Once the code in `main` is ready for production, make a GitHub release. Choose a version of this format `v1.0.0` following [Semantic Versioning](https://semver.org/) that increments on the previous release version. In the description, outline major changes since the last release.
 7. :rocket: Once the release is published, the development deployment will be promoted to production at `https://dailp.northeastern.edu`.
 
-### Creating a Pull Request
-1. Push your code to a non-main branch, like `some-cool-feature`
-2. Create a new pull request in GitHub
-3. If there's a Jira ticket associated with your work, add it to the PR title. For example, `[DP-111] Enable PostCSS auto-prefixing`
-4. Describe the changes in the PR body and add screenshots if applicable
-
-### Reviewing Code
-1. Look through the code on GitHub or locally
-2. If changes are front-end only, evaluate the preview deployment
-3. If the PR includes back-end changes, check out the branch locally
-4. Run the full stack locally against this new branch
-5. Check all changed features and compare against the goal for the ticket
-6. Leave comments on the PR
-7. Approve the PR once you feel like all actionable feedback has been addressed
-
-### Code Review Expectations
-- Acknowledge all comments on your PRs as you read them.
-  A response is best, but even a simple emoji reaction is *way* better than nothing.
-- Respond to requests for review or review comments within 1-2 days. If you cannot, let the PR author know when you'll get to it.
-- If you don't understand a comment, respond with a question.
-- Always format your code before requesting a review.
-  Having to comment about white-space and formatting is a waste of your reviewers time. [prettier](https://prettier.io/) for TypeScript, [rustfmt](https://github.com/rust-lang/rustfmt) for Rust.
-- Include screenshots of front-end changes, or at least instructions for how to verify changed functionality in the preview deployment. For example, "go to page X and click button Y to see the new feature".
-- If you come to a conclusion about some code review in a live conversation, try to briefly record the outcome on GitHub.
-
 ## Monthly Project Planning
 
 Disclaimer: This is an ideal and not exactly what we do right now.
