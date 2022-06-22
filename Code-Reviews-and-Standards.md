@@ -75,6 +75,9 @@ const myStyle = style({
 
 ### Back-end / Rust
 - Code is formatted with `rustfmt`/`cargo fmt`
+- Avoid using `.unwrap()` on `Option<T>` because on failure it causes the program to crash instead of allowing us to handle the error
 
 ### SQL
 - Code is formatted with `sqlfluff fix types/queries` in the root folder
+- Use all lowercase for everything, including keywords like `select`, `where, `join`, etc.
+- Always specify the type of join you're using. e.g. `inner join` instead of shortcut `join`
