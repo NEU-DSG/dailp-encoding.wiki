@@ -72,6 +72,9 @@ const myStyle = style({
   }
 })
 ```
+- Avoid `vw` and `vh` units, especially for desktop styles. Use fixed or percentage sizes instead.
+- Avoid [magic numbers](https://en.wikipedia.org/wiki/Magic_number_(programming)) in styles, use values from `src/style/constants` when possible. You can also add reusable constants if one is missing. For example, use `vspace` for vertical spacing and `hspace` for horizontal spacing instead of values like `10px`.
+- Never write pixel font sizes. Always use `rem` units for that
 
 ### Back-end / Rust
 - Code is formatted with `rustfmt`/`cargo fmt`
