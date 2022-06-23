@@ -59,6 +59,10 @@ if (condition) {
 // ...
 return (...)
 ```
+- Be mindful of how much rendering your hooks require the component to do.
+  - Use `useMemo` when creating expensive objects during render. 
+  - Use only constants for the default value of `useState` because those values are recomputed every render.
+  - Combine multiple `useEffect` calls into one whenever possible
 
 ### Front-end styles
 - Styles are written in `.css.ts` files then imported into `.tsx` files
