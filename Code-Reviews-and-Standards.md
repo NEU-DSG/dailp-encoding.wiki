@@ -61,7 +61,7 @@ return (...)
 ```
 - Be mindful of how much rendering your hooks require the component to do.
   - Use `useMemo` when creating expensive objects during render. 
-  - Use only constants for the default value of `useState` because those values are recomputed every render.
+  - Use primary constants for the default value of `useState` because those values are recomputed every render. You can also do `useState(() => initialValue)` to provide a lazy initial value.
   - Combine multiple `useEffect` calls into one whenever possible
 
 ### Front-end styles
