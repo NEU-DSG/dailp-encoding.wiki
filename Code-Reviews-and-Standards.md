@@ -82,7 +82,7 @@ const myStyle = style({
 
 ### SQL
 - Code is formatted with `sqlfluff fix types/queries` in the root folder
-- Always run `dev-generate-types` before committing SQL changes
+- Always run `dev-generate-types` before committing SQL changes, and also commit the changes to `sqlx-data.json`
 - Table names are singular nouns, i.e. `word`, `document`, `edited_collection`
 - Use all lowercase for everything, including keywords like `select`, `where`, `join`, etc.
 - Always specify the type of join you're using. e.g. `inner join` instead of shortcut `join`
