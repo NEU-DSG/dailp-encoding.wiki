@@ -28,7 +28,7 @@
 
 ## Code Standards
 - Add comments to all top-level items describing what it is in more detail, why it's separate from other things, why it was written like it is, etc.
-  - You could also add a comment describing the whole file (e.g. [Typescript](https://jsdoc.app/tags-file.html)). This can provide the scope of that file/module.
+  - You could also add a comment describing the whole file (e.g. [Typescript](https://jsdoc.app/tags-file.html), [Rust](https://doc.rust-lang.org/rustdoc/how-to-write-documentation.html)). This can provide the scope of that file/module.
 - If you are considering adding a new element of change to your PR, the answer is probably to make a separate PR.
 
 ### Front-end / Typescript / React
