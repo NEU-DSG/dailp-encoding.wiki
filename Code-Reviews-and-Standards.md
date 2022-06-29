@@ -1,3 +1,6 @@
+## External Resources
+- [Google's guide to code reviews](https://google.github.io/eng-practices/)
+
 ## Authoring a Pull Request
 1. Push your code to a non-main branch named after your changes, like `fix-audio-player-loading` or `add-backend-docs`
 2. Create a new pull request in GitHub
@@ -36,6 +39,7 @@
 - Use the relevant [semantic HTML element](https://www.w3schools.com/html/html5_semantic_elements.asp) instead of `div` when possible
 - React components have `PascalCase` names, while other constants and functions get `camelCase` names
 - Use abbreviations in names sparingly -- most of the time the full name is easier for others to understand
+- Avoid brand/library names in our own code. For example, prefer `graphqlClient` over `apolloClient` or `urqlClient`.
 - For React hooks, always check the dependency list to ensure that all other input state is accounted for.
 ```ts
 const [x, setX] = useState(0)
