@@ -28,6 +28,7 @@
 
 ## Code Standards
 - Add comments to all top-level items describing what it is in more detail, why it's separate from other things, why it was written like it is, etc.
+- If you are considering adding a new element of change to your PR, the answer is probably to make a separate PR.
 
 ### Front-end / Typescript / React
 - Code is formatted with `prettier`
