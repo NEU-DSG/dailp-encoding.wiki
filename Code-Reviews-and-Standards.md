@@ -27,6 +27,8 @@
 5. Approve the PR once you feel like all actionable feedback has been addressed
 
 ## Code Standards
+- Add comments to all top-level items describing what it is in more detail, why it's separate from other things, why it was written like it is, etc.
+
 ### Front-end / Typescript / React
 - Code is formatted with `prettier`
 - Encapsulate all code that deals with a `Context` in one file. Never export the context itself, only export a Provider component and one or more hooks exposing context data.
