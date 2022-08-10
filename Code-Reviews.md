@@ -3,7 +3,7 @@
 - [Our code standards](../Code-Standards)
 
 ## Authoring a Pull Request
-1. Push your code to a non-main branch named after your changes, like `fix-audio-player-loading` or `add-backend-docs.
+1. Push your code to a non-main branch named after your changes, like `fix-audio-player-loading` or `add-backend-docs`.
 2. Create a new pull request in GitHub.
 3. If there's a Jira ticket associated with your work, add it to the PR title. For example, `[DP-111] Enable PostCSS auto-prefixing`
 4. Describe the changes in the PR body.
