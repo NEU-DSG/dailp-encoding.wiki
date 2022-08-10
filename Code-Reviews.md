@@ -1,4 +1,4 @@
-## External Resources
+## Resources
 - [Google's guide to code reviews](https://google.github.io/eng-practices/review/)
 - [Our code standards](../Code-Standards)
 
