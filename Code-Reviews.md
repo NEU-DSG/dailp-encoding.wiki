@@ -1,5 +1,6 @@
 ## External Resources
 - [Google's guide to code reviews](https://google.github.io/eng-practices/review/)
+- [Our code standards](../Code-Standards)
 
 ## Authoring a Pull Request
 1. Push your code to a non-main branch named after your changes, like `fix-audio-player-loading` or `add-backend-docs.
