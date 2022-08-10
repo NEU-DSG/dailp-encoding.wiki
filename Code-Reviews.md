@@ -14,6 +14,8 @@
    - If you don't understand a comment, respond with a question.
    - Always format your code before requesting a review.
      Having to comment about white-space and formatting is a waste of your reviewers time. [prettier](https://prettier.io/) for TypeScript, [rustfmt](https://github.com/rust-lang/rustfmt) for Rust.
+6. Respond to review comments within a few days (the sooner the better)
+7. Once a reviewer has approved it, merge with a merge commit
 
 ## Reviewing Pull Requests
 1. Respond to requests for review or review comments within 1-2 days. If you cannot, let the PR author know when you'll get to it.
