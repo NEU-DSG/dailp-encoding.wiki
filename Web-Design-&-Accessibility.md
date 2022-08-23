@@ -20,7 +20,7 @@ Accessibility has proven to be a sticking point for developers getting oriented 
 - [Basic web inspector tutorial](https://blog.devmountain.com/how-to-use-inspect-element-jump-into-what-makes-a-web-page-tick/): I use the web inspector to do simple experimentation of page layout, colors, and fonts on an existing website.
 - [Typography.js](https://kyleamathews.github.io/typography.js/): Use the toolbar on the right side to test out combinations of fonts, vertical rhythm, and other typographic parameters. We use this framework internally, so we can adapt parameters tested there directly.
 
-### Miscellaneous Guidelines
+### UX Design Process
 - Start designs in grayscale (or minimal coloring) when possible. When getting conceptual or functional feedback, use only black/white/gray so that your audience isn't distracted by colors but focuses on the shapes and concepts instead. Then later on, when the concept is solid, add color.
 - Everything must ultimately be vector rather than raster. All logos, icons, and design prototypes should be vector `.svg` files. For the final product, this is necessary. For prototypes that need evaluation and feedback, using grayscale vectors reduces distractions. I use raster (like drawings on paper) for initial drafting/sketching before any phases of feedback.
 - When possible, bring many different prototypes (and past versions of your favorites) to feedback sessions for your collaborators to be able to compare. This gives them more opportunities to give constructive feedback, because they can say "Well, I like this part of this one and that part of that one," etc.
