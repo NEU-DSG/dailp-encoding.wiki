@@ -1,6 +1,6 @@
 ## Accessible Design
 
-Accessibility has proven to be a sticking point for developers getting oriented on the front-end of this project. Accessibility is commonly overlooked or insufficient partly because it has a broad definition: easy to access and use for people of all abilities. On the web, basic things to consider are using [the relevant ARIA tags](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA), making all information/functionality accessible by both keyboard and mouse, and ensuring high contrast. For designing accessible web UI, check out [this list of resources and tips](https://github.com/NEU-DSG/dailp-encoding/wiki/Web-Design-Resources).
+Accessibility has proven to be a sticking point for developers getting oriented on the front-end of this project. Accessibility is commonly overlooked or insufficient partly because it has a broad definition: easy to access and use for people of all abilities. On the web, basic things to consider are using [the relevant ARIA tags](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA), making all information/functionality accessible by both keyboard and mouse, and ensuring high contrast.
 
 ### Tips & Resources
 - [Avoid tooltips unless you really need them](https://sarahmhigley.com/writing/tooltips-in-wcag-21/). When you do use tooltips, make sure they provide only supplementary info.
