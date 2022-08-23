@@ -43,6 +43,14 @@ return (...)
   - Use primary constants for the default value of `useState` because those values are recomputed every render. You can also do `useState(() => initialValue)` to provide a [lazy initial state](https://reactjs.org/docs/hooks-reference.html#lazy-initial-state).
   - Combine multiple `useEffect` calls into one whenever possible
 
+### React Context
+
+When creating a new React context to store global state, there are a few guidelines to consider.
+
+- Put the context object in a new file and call it `XContext` where X names the state, along with a provider component `XProvider` and one or more hooks that allow components to consume/affect the state.
+- Never export `XContext` itself, put all direct usage of it in the same file.
+- If the context interacts with an external system like cookies, local storage, or a 3rd party API then encapsulate as much direct usage of that system into the provider itself to avoid leaking implementation details.
+
 ### Front-end styles
 - Styles are written in `.css.ts` files then imported into `.tsx` files
 - All styles are mobile-first, with desktop styles applied based on media queries. For example:
