@@ -1,12 +1,16 @@
-## Building Accessible Components
+## Accessible Design
 
 Accessibility has proven to be a sticking point for developers getting oriented on the front-end of this project. Accessibility is commonly overlooked or insufficient partly because it has a broad definition: easy to access and use for people of all abilities. On the web, basic things to consider are using [the relevant ARIA tags](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA), making all information/functionality accessible by both keyboard and mouse, and ensuring high contrast. For designing accessible web UI, check out [this list of resources and tips](https://github.com/NEU-DSG/dailp-encoding/wiki/Web-Design-Resources).
 
+Some tips:
+- [Avoid tooltips unless you really need them](https://sarahmhigley.com/writing/tooltips-in-wcag-21/). When you do use tooltips, make sure they provide only supplementary info.
+
+## Accessible Implementation
 In general, we use [Reakit](https://reakit.io) to build React components.
 Reakit has several granular building blocks that handle basic accessibility concerns like focus management and screen-reader labeling.
 It also has higher level building blocks for things like [modal dialogs](https://reakit.io/docs/dialog/), [tab panels](https://reakit.io/docs/tab/), and [menus](https://reakit.io/docs/menu/) that are immediately more accessible than what we might build from scratch.
 
-## Styling and Events
+### Styling and Events
 
 You may run into scenarios where a particular interaction could be implemented using either JavaScript or purely with CSS.
 A good mantra to follow is:
