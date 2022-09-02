@@ -16,10 +16,10 @@ Use this special syntax in a separate paragraph to reference the 5th word in `DD
 [DD6:5]
 ```
 
-and this to reference the 5th and 6th words in `EFN1`:
+and this to reference the 6th and 7th words in `EFN1`:
 
 ```
-[EFN1:5-7]
+[EFN1:6-7]
 ```
 
 ## FAQ
