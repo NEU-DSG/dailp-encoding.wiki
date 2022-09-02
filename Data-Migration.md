@@ -28,3 +28,10 @@ So far, that ordering is as follows:
 - **Contributor Role**: Short description of the person above's role in the document, i.e. Annotator. The role should match with the person name in the same column one row above.
 - **Source Attribution**: Where this manuscript was sourced from, i.e. Beineke Rare Book & Manuscript Library
 - **Source Attribution Link**: A link to the organization or specific record this document was source from. Each entry should correspond with the source just above it.
+
+
+## Edited Collections (WIP)
+
+- What spreadsheets does data come from?
+- What is the high level structure of collections?
+- Link to DB docs
