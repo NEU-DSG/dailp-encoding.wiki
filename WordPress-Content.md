@@ -9,6 +9,7 @@ Some elements of WordPress content may not display the same way on the final web
 
 You can reference one or many words in a document from a WordPress page.
 This will show the word exactly as it is presented on the document page.
+You'll need to know the shorthand ID for the document and what number of words you want from the document.
 
 Use this special syntax in a separate paragraph to reference the 5th word in `DD6`:
 
