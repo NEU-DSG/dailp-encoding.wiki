@@ -7,8 +7,19 @@ Some elements of WordPress content may not display the same way on the final web
 
 ## Referencing Manuscripts
 
+You can reference one or many words in a document from a WordPress page.
+This will show the word exactly as it is presented on the document page.
+
+Use this special syntax in a separate paragraph to reference the 5th word in `DD6`:
+
 ```
 [DD6:5]
+```
+
+and this to reference the 5th and 6th words in `EFN1`:
+
+```
+[EFN1:5-7]
 ```
 
 ## FAQ
