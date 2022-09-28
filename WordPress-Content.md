@@ -17,7 +17,7 @@ Use this special syntax in a separate paragraph to reference the 5th word in `DD
 [DD6:5]
 ```
 
-and this to reference the 6th and 7th words in `EFN1`:
+and this to reference the 6th and 7th words in `EFN1` (the range `6-7` is inclusive on both ends):
 
 ```
 [EFN1:6-7]
