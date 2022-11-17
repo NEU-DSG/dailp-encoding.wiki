@@ -25,7 +25,7 @@ and this to reference the 6th and 7th words in `EFN1` (the range `6-7` is inclus
 
 ## Defined Classes for Printed Styling
 
-To format Wordpress pages for printing, several classes were defined that should be used to style the Wordpress pages for proper print formatting. These classes will need to be included in the HTML of Wordpress pages.
+To format Wordpress pages for printing, several classes were defined that should be used to style the Wordpress pages for proper print formatting. These classes can be used to style any elements needed in the Wordpress page HTML.
 
 - `section`: Used for content that should be kept together and not broken up between pages.
 - `short-answer`: Used for content where there is a question and an input field, and styles them to stay on the same line.
