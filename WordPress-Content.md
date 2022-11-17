@@ -25,6 +25,8 @@ and this to reference the 6th and 7th words in `EFN1` (the range `6-7` is inclus
 
 ## Defined Classes for Printed Styling
 
+To format Wordpress pages for printing, several classes were defined that should be used to style the Wordpress pages for proper print formatting. These classes will need to be included in the HTML of Wordpress pages.
+
 - `section`: Used for content that should be kept together and not broken up between pages.
 - `short-answer`: Used for content where there is a question and an input field, and styles them to stay on the same line.
 
@@ -43,6 +45,7 @@ Will appear like so:
 ![image](https://user-images.githubusercontent.com/40529597/202523219-16d5111a-10be-4895-8bc6-59a97926ca5f.png)
 
 - `syllabary-input`: For content where the input field is a large box.
+
 ```
 <p class="syllabary-input">
 <span><span class="show-on-print" style="display: none;">1.</span><input type="text" /></span>
@@ -51,9 +54,11 @@ Will appear like so:
 </p>
 ```
 
+Will appear like so:
 ![image](https://user-images.githubusercontent.com/40529597/202523266-b33bebda-92ce-44a1-9cd9-5605785858f7.png)
 
-- `show-on-print`: Styles element to show up only on print, but element must be defined with a `display:none` style.
+- `show-on-print`: Styles element to show up only on print, but element must also be given a `display: none` style.
+
 ```
 <span class="show-on-print" style="display: none;">1.</span>
 ```
