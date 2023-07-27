@@ -4,7 +4,7 @@ How do you find production or development resources and logs? Look no further!
 
 1. Sign into AWS and select the appropriate user role for the environment you want to inspect
 2. Find our bastion EC2 server
-  - Go to AWS EC2, filter by tag `nu:application=dailp-app`
+  - Go to AWS EC2 -> Instances -> filter by tag `nu:application=dailp-app`
 3. Use "Session Manager" to get a shell in the browser
 4. Check if `psql` exists with `which psql` 
 5. (optional) Install `psql` to the Bastion server if needed
