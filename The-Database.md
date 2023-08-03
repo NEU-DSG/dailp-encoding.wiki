@@ -63,7 +63,7 @@ sqlx migrate add "[DESCRIPTION]"
 ```
 
 ### Adding a reversible migration
-> [!WARNING]  
+> [!Warning]  
 > _All_ migrations must be _either_ reversible or not. Since we use non-reversible migrations now, we cannot add new reversible migrations until we retroactively convert existing migrations to be reversible.
 
 Creating a reversible migration allows us to roll back breaking migrations without having to rebuild the db from scratch.
