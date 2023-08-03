@@ -50,3 +50,28 @@ Resources for learning how to write SQL:
   sqlfluff fix types/queries
   ```
 
+## Writing New Schema Migrations
+### Adding a basic migration
+To add new tables and fields to the database, we need to create a migration sql file.
+First, navigate to the types directory:
+``` sh
+cd types
+```
+then run
+``` sh
+sqlx migrate add "[DESCRIPTION]"
+```
+
+### Adding a reversible migration
+> [!WARNING]  
+> _All_ migrations must be _either_ reversible or not. Since we use non-reversible migrations now, we cannot add new reversible migrations until we retroactively convert existing migrations to be reversible.
+
+Creating a reversible migration allows us to roll back breaking migrations without having to rebuild the db from scratch.
+
+In the types directory, run
+``` sh
+sqlx migrate add -r "[DESCRIPTION]"
+```
+
+The `-r` flag creates one `.up.sql` file and one `.down.sql` file, allowing for reversible migrations. In the `.up.sql` write setup code for new tables, fields, etc. In the `.down.sql` file, write teardown code for those same tables, fields, etc.
+
