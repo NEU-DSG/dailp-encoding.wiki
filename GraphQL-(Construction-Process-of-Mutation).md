@@ -1,5 +1,3 @@
-# Overview
-
 # How the data flows through a GraphQL Mutation back-to-front
 
 ### 1.
