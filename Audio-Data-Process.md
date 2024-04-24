@@ -7,4 +7,4 @@ More about user audio can be found here: [Audio Data Process - User Audio](https
 
 # Ingested Audio
 
-More about ingested audio can be found here: [Audio Data Process - Ingested Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/Audio-Data-Process-Ingested-Audio)
+More about ingested audio can be found here: [Audio Data Process - Ingested Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/Audio-Data-Process-%E2%80%90-Ingested-Audio)
