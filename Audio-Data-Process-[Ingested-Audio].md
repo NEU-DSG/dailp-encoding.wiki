@@ -1,3 +1,7 @@
+# Context
+
+There are two types of audio on the DAILP site. Some audio has been uploaded or recorded by users on the site. This is called "user audio" and is described on a separate page. You can learn more about audio in general here: stub.
+
 # Overview
 Currently, DAILP's audio data processes begins data collection and recording over Zoom, followed by encoding and segmenting using Praat, and ending with archiving in the DSG Digital Repository Service (DRS). Over the next three months, archived audio segments will be attached to entries in the DAILP database and displayed publicly on the DAILP website.
 
