@@ -3,7 +3,7 @@ There are two kinds of audio data at DAILP. Audio that comes from (virtual) reco
 
 # User Audio
 
-More about user audio can be found here: [Audio Data Process - User Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/Audio-Data-Process-User-Audio)
+More about user audio can be found here: [Audio Data Process - User Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/Audio-Data-Process-User---Audio)
 
 # Ingested Audio
 
