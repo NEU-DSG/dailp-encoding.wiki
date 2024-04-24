@@ -1,4 +1,6 @@
 # Overview
+There are two sources for audio on the DAILP site. This page describes audio recorded by DAILP during Zoom sessions. For audio recorded or uploaded by individual users, see [User Contributed Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Contributed-Audio)
+
 Currently, DAILP's audio data processes begins data collection and recording over Zoom, followed by encoding and segmenting using Praat, and ending with archiving in the DSG Digital Repository Service (DRS). Over the next three months, archived audio segments will be attached to entries in the DAILP database and displayed publicly on the DAILP website.
 
 # Before Recording
