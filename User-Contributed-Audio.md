@@ -4,9 +4,11 @@ This page describes audio uploaded by individual users through the DAILP site. F
 
 User Contributed Audio refers to individual word audio uploaded or recorded by users through the word pane on the DAILP site. This audio is uploaded to AWS S3 and several records are made in DAILP's database to record who contributed this audio and when.
 
+A user's ability to upload or record audio is based on their [Groups](https://github.com/NEU-DSG/dailp-encoding/wiki/User-groups-and-roles).
+
 # Contributing audio (recording and uploading)
 
-Users on the DAILP site in the `Contributors` group may record word audio on the site. By default, user-contributed audio is not shown to readers (viewers of the site who are not signed in or who are signed in but do not have any roles). User-contributed audio must be marked to be shown to readers by a user in the `Editors` group. See [Curating Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/Audio-Data-Process) below. `Editors` can also upload audio from other programs (ie. audio from a recording session).
+Users on the DAILP site in the `Contributors` group may record word audio on the site. By default, user-contributed audio is not shown to readers (viewers of the site who are not signed in or who are signed in but do not have any roles). User-contributed audio must be marked to be shown to readers by a user in the `Editors` group. See [Curating Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Contributed-Audio#curating-audio) below. `Editors` can also upload audio from other programs (ie. audio from a recording session).
 
 To contribute audio, begin by selecting a word (opening the word pane) and clicking `Edit` at the top right of the pane. The controls to upload or record audio (based on your groups) should be visible in this word editing pane. If you do not have the option to upload audio, you may not have the correct groups tied to your account, and should contact a site administrator.
 
