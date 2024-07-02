@@ -14,8 +14,7 @@ mkdir -p ~/.config/nix
 echo "experimental-features = nix-command flakes" > ~/.config/nix/nix.conf
 ```
 ### Windows Setup
-Windows sucks for development.
-Instead, use Linux inside of Windows!
+Use Linux inside of Windows!
 WSL install guide
 Install nix with this command
 Might be relevant advice here
