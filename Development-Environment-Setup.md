@@ -20,6 +20,16 @@ WSL install guide
 Install nix with this command
 Might be relevant advice here
 
+### Linux Setup (non-NixOS)
+
+Follow these instructions for multi-user installation.
+Then, run the following commands:
+```
+mkdir -p ~/.config/nix
+echo "experimental-features = nix-command flakes" > ~/.config/nix/nix.conf
+```
+Install direnv
+
 2. Git
 
 3. Front-end
