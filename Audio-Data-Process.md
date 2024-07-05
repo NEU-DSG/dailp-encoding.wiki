@@ -1,7 +1,11 @@
 # Overview
 There are two sources for audio on the DAILP site. This page describes audio recorded by DAILP during Zoom sessions. For audio recorded or uploaded by individual users, see [User Contributed Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Contributed-Audio)
 
-Currently, DAILP's audio data processes begins data collection and recording over Zoom, followed by encoding and segmenting using Praat, and ending with archiving in the DSG Digital Repository Service (DRS). Over the next three months, archived audio segments will be attached to entries in the DAILP database and displayed publicly on the DAILP website.
+As of Spring 2023, DAILP has moved its long term storage and archiving of audio from from the Northeastern University Digital Scholarship Group's (DSG) Digital Repository Service (DRS) to DAILP-managed AWS S3 buckets in preparation for user submitted audio.
+
+As of Spring 2024, DAILP has started moving all new audio recording to the DAILP website using the user contribution workflow.
+
+Prior to Spring 2024, DAILP's audio data processes began data collection and recording over Zoom, followed by encoding and segmenting using Praat, and ending with archiving in the DSG Digital Repository Service (DRS). Archived audio segments were attached to entries in the DAILP database and displayed publicly on the DAILP website.
 
 # Before Recording
 The document recording process can begin with any document DAILP has access to, provided the document has at least a syllabary transcription and a free translation. From here, there is a brief period where the translation team can highlight words or passages to present to our translation team during document recording sessions. Once these two steps are complete, a document can be queued for recording.
