@@ -28,7 +28,7 @@ Converting code between environments is managed through a controlled release pro
 Data is transferred between environments via spreadsheet/S3/DB migration
 Data, such as documents, audio, and translations, are migrated via spreadsheets, databases, or cloud storage services like AWS S3. Scripts convert spreadsheets into database entries. Database migration tools are used to update schemas and transfer content. Scripts are used to manage changes in database structures so that any modifications to the databases are replicated across all environments, ensuring consistency and scalability.
 
-More information can be found in ## [DAILP Data Migration](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Migration) 
+More information can be found in [DAILP Data Migration](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Migration) 
 
 ### Community Engagement through UAT
 
