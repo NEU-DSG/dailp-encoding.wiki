@@ -1,3 +1,6 @@
+> [ ! Note ]
+> This page is about the high-level decisions around our types. For documentation about specific types, see our [Rustdoc](https://dailp.northeastern.edu/rustdoc/dailp/).
+
 We define our data structures in Rust code and store all of our data in JSON format on [MongoDB](https://www.mongodb.com/).
 
 ## Representation
