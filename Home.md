@@ -2,7 +2,7 @@ Welcome to the DAILP wiki! This page should give you a short introduction to the
 
 ## What is DAILP?
 
-DAILP is a community-based digital archive created to continuously support indigenous peoples’ knowledge, interpretations, and representations of the past. Our selection of handwritten documents in the Cherokee syllabary are sourced from the Kilpatrick Collection at the Beinecke Rare Book and Manuscript Library of Yale University. These manuscripts have been translated by Cherokee speakers and thoroughly analyzed and annotated by Cherokee linguists in our collective. Moving forward, we hope for DAILP to become a collaborative place for indigenous language learners, speakers, and scholars to translate documents and other media across American Indian languages.
+DAILP is a community-based digital archive created to continuously support indigenous peoples’ knowledge, interpretations, and representations of the past. Our selection of handwritten documents in the Cherokee syllabary are sourced from the Kilpatrick Collection at the Beinecke Rare Book and Manuscript Library of Yale University and the Newberry Library in Chicago. These manuscripts have been translated by Cherokee speakers and thoroughly analyzed and annotated by Cherokee linguists in our collective. Moving forward, we hope for DAILP to become a collaborative place for indigenous language learners, speakers, and scholars to translate documents and other media across American Indian languages.
 
 ## Further Documentation
 
