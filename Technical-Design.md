@@ -1,3 +1,16 @@
+This document provides an overview of the technical architecture of the Digital Archive of Indigenous Language Persistence (DAILP) project, detailing the components and technologies utilized across the application stack.​
+
+# Application Model (Parts of the stack)
+
+The DAILP application is structured into several key components, each responsible for specific functionalities:
+
+## Front-end
+
+The front-end is written in [TypeScript](https://www.typescriptlang.org/), built with [React](https://reactjs.org/) and [vite-plugin-ssr](https://vite-plugin-ssr.com/).
+
+- [Accessibility guidelines](https://github.com/NEU-DSG/dailp-encoding/wiki/Front-end-&-Web-Accessibility-Implementation)
+- Use [reakit](https://reakit.io/docs/get-started/) components when possible
+
 ## Back-end
 
 All back-end code is written in [Rust](https://rust-lang.org) because it focuses on type safety and compile-time program validation, allowing us to write robust code easily.
@@ -6,12 +19,7 @@ All back-end code is written in [Rust](https://rust-lang.org) because it focuses
 - [Data Representation](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Representation)
 - [Data Migration](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Migration)
 
-## Front-end
 
-The front-end is written in [TypeScript](https://www.typescriptlang.org/), built with [React](https://reactjs.org/) and [vite-plugin-ssr](https://vite-plugin-ssr.com/).
-
-- [Accessibility guidelines](https://github.com/NEU-DSG/dailp-encoding/wiki/Front-end-&-Web-Accessibility-Implementation)
-- Use [reakit](https://reakit.io/docs/get-started/) components when possible
 
 ## Development Resources
 Here are a few resources that may be helpful during development or if you just want to explore the technical details of the project.
