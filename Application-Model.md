@@ -23,5 +23,5 @@ The frontend is a single-page application (SPA) built using modern, accessible, 
 - Core tables, documents, google sheets
 - Parts of application + how they communicate with each other 
 
-Data migration
-Infrastructure
+- Data migration
+- Infrastructure
