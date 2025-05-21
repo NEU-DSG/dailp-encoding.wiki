@@ -4,27 +4,38 @@ This document provides an overview of the technical architecture of the Digital 
 
 The DAILP application is structured into several key components, each responsible for specific functionalities:
 
-## Front-end
+## Front-end Technical Details
 
 The front-end is written in [TypeScript](https://www.typescriptlang.org/), built with [React](https://reactjs.org/) and [vite-plugin-ssr](https://vite-plugin-ssr.com/).
 
 - [Accessibility guidelines](https://github.com/NEU-DSG/dailp-encoding/wiki/Front-end-&-Web-Accessibility-Implementation)
-- Use [reakit](https://reakit.io/docs/get-started/) components when possible
+  - Prioritize accessibility throughout UI components.
+  - Use [reakit](https://reakit.io/docs/get-started/) components when possible for accessible, headless UI building blocks.
 
 ## Back-end
 
-All back-end code is written in [Rust](https://rust-lang.org) because it focuses on type safety and compile-time program validation, allowing us to write robust code easily.
+All back-end code is written in [Rust](https://rust-lang.org).
 
-- [Infrastructure](https://github.com/NEU-DSG/dailp-encoding/wiki/Back-end-Infrastructure)
-- [Data Representation](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Representation)
-- [Data Migration](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Migration)
+- [Infrastructure](https://github.com/NEU-DSG/dailp-encoding/wiki/Back-end-Infrastructure): Core setup, deployment configuration, and hosting environments.
+- [Data Representation](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Representation): Schema design and data structures.
+- [Data Migration](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Migration): Scripts and tools for updating or transferring datasets between versions.
 
+## Wordpress (WP) Technical Details
 
+## GQL Technical Details
+
+## DB Technical Details
+
+## IT Infrastructure
+
+DAILP is hosted vida Amazon Web Services (AWS):
+- **Why:** Scalable infrastructure, easy integration 
+- **How:**
 
 ## Development Resources
-Here are a few resources that may be helpful during development or if you just want to explore the technical details of the project.
+These resources support developers in contributing to or exploring DAILP’s codebase and infrastructure.
 
-- [Development Processes](https://github.com/NEU-DSG/dailp-encoding/wiki/Development-Processes): How we manage development and contributions
+- [Development Processes](https://github.com/NEU-DSG/dailp-encoding/wiki/Development-Processes): Guidelines for contributing code and managing pull requests.
 - [GraphQL Playground](https://dailp.northeastern.edu/api/graphql): Inspect the GraphQL schema that governs DAILP data, and make real queries against our lexical resources and Cherokee corpus.
-- [Back-end Documentation](https://dailp.northeastern.edu/rustdoc/dailp): Check out the documentation for all of the back-end code, which is written in Rust. This documentation is generated with [`rustdoc`](https://doc.rust-lang.org/rustdoc/what-is-rustdoc.html).
-- [Rust API Guidelines](https://rust-lang.github.io/api-guidelines/checklist.html): Follow these guidelines where possible when working on library code, like the `dailp` crate (in the `types` folder).
+- [Back-end Documentation](https://dailp.northeastern.edu/rustdoc/dailp): Check out the documentation for all of the back-end code, which is written in Rust. 
+- [Rust API Guidelines](https://rust-lang.github.io/api-guidelines/checklist.html): Follow these guidelines where possible when working on library code, like the dailp crate (in the types folder).
