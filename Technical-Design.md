@@ -20,18 +20,6 @@ All back-end code is written in [Rust](https://rust-lang.org).
 - [Data Representation](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Representation): Schema design and data structures.
 - [Data Migration](https://github.com/NEU-DSG/dailp-encoding/wiki/Data-Migration): Scripts and tools for updating or transferring datasets between versions.
 
-## Wordpress (WP) Technical Details
-
-## GQL Technical Details
-
-## DB Technical Details
-
-## IT Infrastructure
-
-DAILP is hosted vida Amazon Web Services (AWS):
-- **Why:** Scalable infrastructure, easy integration 
-- **How:**
-
 ## Development Resources
 These resources support developers in contributing to or exploring DAILP’s codebase and infrastructure.
 
