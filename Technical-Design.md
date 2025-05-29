@@ -4,7 +4,7 @@ This document provides an overview of the technical architecture of the Digital 
 
 The DAILP application is structured into several key components, each responsible for specific functionalities:
 
-![flow chart for Technical Design page](https://github.com/user-attachments/assets/f6144a7a-fb9e-49ba-a706-a56b7464ef94)
+![flow chart for Technical Design page-2](https://github.com/user-attachments/assets/02ef3a37-5a15-4f96-867d-9154baf615b4)
 
 ## Front-end Technical Details
 
