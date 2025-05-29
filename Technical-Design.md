@@ -1,3 +1,6 @@
+
+![flow chart for Technical Design page](https://github.com/user-attachments/assets/f6144a7a-fb9e-49ba-a706-a56b7464ef94)
+
 This document provides an overview of the technical architecture of the Digital Archive of Indigenous Language Persistence (DAILP) project, detailing the components and technologies utilized across the application stack.​
 
 # Application Model (Parts of the stack)
