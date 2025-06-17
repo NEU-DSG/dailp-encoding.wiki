@@ -15,7 +15,6 @@ DAILP's manuscript annotation and analysis process enriches a manuscript and con
 
 This analysis and annotation is the source of the data used on the DAILP website and exposed on DAILP's API.
 
-
 [Read More ➡️](https://github.com/NEU-DSG/dailp-encoding/wiki/Manuscript-Annotation-and-Analysis)
 
 ## Audio Recordings
