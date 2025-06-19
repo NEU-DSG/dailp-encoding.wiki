@@ -15,9 +15,9 @@
 > - [[Word-Level Analysis]]
 - [[User Contributed Audio]]
 - [[Audio Data Process]]
+- [[Manuscript Annotation and Analysis]]
 - [[Language Specific Limitations]]
 - [[Annotation and Analysis (Before 2024)]]
-- [[Manuscript Annotation and Analysis (Before 2024)]]
 
 ## [[Technical Design]]
 - [[Code Standards]]
