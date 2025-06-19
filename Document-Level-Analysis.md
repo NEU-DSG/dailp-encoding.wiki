@@ -2,7 +2,7 @@
 This page provides an outline of how document-level information is organized, annotated, and analyzed by our translation team post-2024. 
 
 ## Document Level Annotation
-Documents are any primary source of archival material the translation teams have identified to include in a collection. These may come in any modality, from handwritten letters and stories to audio files and more. Documents are part of edited collections, which are community-designed groupings of sources at a higher level. Documents are selected for translation by community groups. 
+Documents are any primary source of archival material the translation teams have identified to include in a collection. These may come in any modality, from handwritten letters and stories to audio files and more. Documents are part of [edited collections](https://github.com/NEU-DSG/dailp-encoding/wiki/Edited-Collections), which are community-designed groupings of sources at a higher level. Documents are selected for translation by community groups. 
 
 ## Free Translation
 Document-level translation provides the overall meaning of a passage (free translation in English), as opposed to word-for-word translation (direct translation). Free translation allows for the description of cultural information, idiomatic or poetic expressions, and contextual information in the target language (English). 
