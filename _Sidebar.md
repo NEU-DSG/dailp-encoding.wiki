@@ -29,7 +29,7 @@
 - [[User Groups and Roles]]
 - [[Wordpress Content]]
 - [[Web Design & Accessibility]]
-- [[Front End & Web Accessibility Implementation]]
+> - [[Front End & Web Accessibility Implementation]]
 
 ## [[Development Processes]]
 - [[Workflows]]
