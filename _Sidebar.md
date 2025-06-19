@@ -8,7 +8,7 @@
 - [[Culturally-Sensitive Information]]
 - [[UX Design]]
 
-## [[Annotation and Analysis]]
+## Annotation and Analysis
 - [[Language Model]]
 > - [[Edited Collections]]
 > - [[Document-Level Analysis]]
