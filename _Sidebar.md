@@ -35,5 +35,5 @@
 - [[Developer Workspace Setup]]
 - [[GraphQL (Construction Process of Mutation)]]
 - [[The Database]]
-- [[Back-End Infrastructure]]
+- [[Back End Infrastructure]]
 - [[Code Reviews]]
