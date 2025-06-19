@@ -1,7 +1,20 @@
 ## Overview
-This page provides a broad description of DAILP's data annotation and analysis processes. Currently, our data analysis and annotation centers around two types of data: Manuscript images and Audio recordings. 
+This page provides a broad description of DAILP's data annotation and analysis processes. 
 
-## Manuscript Annotation and Analysis
+## Community-Based Design
+All archival material is selected by community members for translation. Once documents are identified, our translation team works to provide free translations and linguistic information on multiple levels of detail. 
+
+## Levels of Analysis
+Edited collections are the system of documents identified for a particular theme, scope, and audience by community members. Read more about our language annotation process at this level here. 
+
+Documents are individual, primary sources of archival material in a wide variety of mediums that are organized into edited collections. Read more about document-level language analysis here.
+
+Each individual word within a document is translated and annotated with multiple layers of information. Read more about our word-level analysis here. 
+
+## Language Audio 
+Prior to 2024, language audio was [recorded in Zoom](https://github.com/NEU-DSG/dailp-encoding/wiki/Audio-Data-Process). After 2024, the [process of adding audio](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Contributed-Audio) is supported by the DAILP translation interface. This allows users to directly upload their own pronunciations of words and phrases, and to provide more commentary about dialect and pragmatic information.
+
+## Manuscript Annotation and Analysis Prior to 2024
 
 DAILP's manuscript annotation and analysis process enriches a manuscript and connects the original writing to a broad English translation. We create an [interlinear glossed text](https://en.wikipedia.org/wiki/Interlinear_gloss), containing:
 
@@ -17,7 +30,7 @@ This analysis and annotation is the source of the data used on the DAILP website
 
 [Read More ➡️](https://github.com/NEU-DSG/dailp-encoding/wiki/Manuscript-Annotation-and-Analysis)
 
-## Audio Recordings
+## Audio Recordings Prior to 2024
 
 DAILP's audio recording analysis and annotation process involves: 
 1. Recording of manuscript readings
