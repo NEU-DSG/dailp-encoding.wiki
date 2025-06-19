@@ -1,5 +1,5 @@
 ## Overview
-This page provides a broad description of DAILP's data annotation and analysis processes. Currently, our data analysis and annotation centers around two types of data: Manuscript images and Audio recordings. 
+This page provides a broad description of DAILP's data annotation and analysis processes. Prior to 2024, our data analysis and annotation centered around two types of data: Manuscript images and Audio recordings. 
 ## Manuscript Annotation and Analysis
 DAILP's manuscript annotation and analysis process enriches a manuscript and connects the original writing to a broad English translation. We create an [interlinear glossed text](https://en.wikipedia.org/wiki/Interlinear_gloss), containing:
 1. Transcription of the source syllabary layer
