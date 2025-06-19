@@ -28,6 +28,7 @@
 - [[Data Migration]]
 - [[User Groups and Roles]]
 - [[Wordpress Content]]
+- [[Web Design and Accessibility]]
 - [[Front End & Web Accessibility Implementation]]
 
 ## [[Development Processes]]
