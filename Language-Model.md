@@ -1,5 +1,5 @@
 ## Overview
-This page provides a broad description of DAILP's language annotation and analysis processes. 
+This page provides a broad description of DAILP's language annotation and analysis processes after 2024. 
 
 ## Community-Based Design
 All archival material is selected by community members for translation. Once documents are identified, our translation team works to provide free translations and linguistic information on multiple levels of detail. 
