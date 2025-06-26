@@ -1,9 +1,7 @@
-# Workflows
-
-## Overview
+# Overview
 This page describes different types of workflows for development processes implemented from 2024 and onward. The various workflows are composed of information that can inform administrators and developers of the capabilities of the site. 
 
-## User Workflows 
+# User Workflows 
 User Workflows are what users can do on the site. The different processes that will be described are:
 
 * **Foundations of the site:**
@@ -25,7 +23,7 @@ User Workflows are what users can do on the site. The different processes that w
   - This section will include how to edit and search for a word on the site. 
   - It will also contain some needed information about DAILP’s language model with a link to our language model section for additional information if needed. 
 
-## Development Workflows
+# Development Workflows
 This workflow page describes the process of how developers maintain the code driving the website. This consists of a contribution guide and onboarding documentation. Developers can learn how to set up their computers to get started writing code.
 
 * **Contribution Guide:**
@@ -34,7 +32,7 @@ This workflow page describes the process of how developers maintain the code dri
 * **Onboarding Documentation:**
   - This consists of what developers need to get started on coding such as Development Environment Setup, Git, Front-end and Rust Back-end. 
 
-## Administrative Workflows
+# Administrative Workflows
 
 This page describes what DAILP, as a project, does to organize and support tribal translation teams (e.g. Eastern Band of Cherokee Indians, Anishinaabemowin, and United Keetoowah Band of Cherokee Indians). The translation teams develop and administer processes to create their own digital edited collections. Translation teams develop content and technical documentation for their workflows and the digital edited collections they create.
 
