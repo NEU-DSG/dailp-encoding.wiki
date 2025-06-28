@@ -24,7 +24,7 @@ User Workflows are what users can do on the site. The different processes that w
   - It will also contain some needed information about DAILP’s language model with a link to our language model section for additional information if needed. 
 
 # Development Workflows
-This workflow page describes the process of how developers maintain the code driving the website. This consists of a contribution guide and onboarding documentation. Developers can learn how to set up their computers to get started writing code.
+This [Development Workflows page](https://github.com/NEU-DSG/dailp-encoding/wiki/Development-Workflows) describes the process of how developers maintain the code driving the website. This consists of a contribution guide and onboarding documentation. Developers can learn how to set up their computers to get started writing code.
 
 * **Contribution Guide:**
   - This consists of what DAILP expects in code.
