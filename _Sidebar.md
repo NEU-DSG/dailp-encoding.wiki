@@ -3,7 +3,7 @@
 
 ## [[Community-Based Design]]
 - [[Care Principles]]
-- [[Collaborative Decision-Making Process]]
+- [[Collective Decision-Making Process]]
 - [[Data Resilience]]
 - [[Culturally-Sensitive Information]]
 - [[UX Design]]
