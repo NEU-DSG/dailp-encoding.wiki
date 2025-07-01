@@ -33,6 +33,7 @@
 
 ## [[Development Processes]]
 - [[Workflows]]
+> - [[Development Workflows]]
 - [[Developer Workspace Setup]]
 - [[GraphQL (Construction Process of Mutation)]]
 - [[The Database]]
