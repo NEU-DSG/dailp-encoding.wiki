@@ -2,7 +2,7 @@
 - [[Home]]
 
 ## [[Community-Based Design]]
-- [[Care Principles]]
+- [[CARE Principles]]
 - [[Collective Decision-Making Process]]
 - [[Data Resilience]]
 - [[Culturally-Sensitive Information]]
