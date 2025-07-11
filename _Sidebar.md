@@ -7,6 +7,7 @@
 - [[Data Resilience]]
 - [[Culturally-Sensitive Information]]
 - [[UX Design]]
+- [[Metadata]]
 
 ## Annotation and Analysis
 - [[Language Model]]
