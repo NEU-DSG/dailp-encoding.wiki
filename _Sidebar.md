@@ -36,7 +36,7 @@
 - [[Workflows]]
 > - [User Workflows](https://github.com/NEU-DSG/dailp-encoding/wiki/Workflows#user-workflows)
 > - [[Development Workflows]]
-> - [[Administrative Workflows]]
+> - [Administrative Workflows](https://github.com/NEU-DSG/dailp-encoding/wiki/Workflows#administrative-workflows)
 - [[Developer Workspace Setup]]
 - [[GraphQL (Construction Process of Mutation)]]
 - [[The Database]]
