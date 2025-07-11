@@ -52,7 +52,7 @@ This page describes what DAILP, as a project, does to organize and support triba
     - This section will include insight into how DAILP creates the Translation Environment. 
 
   * **CARE Principles**
-    - The [CARE Principles page](https://github.com/NEU-DSG/dailp-encoding.wiki.git) under Community-based Design provides information about DAILP’s community-based CARE Principles.      
+    - The [CARE Principles page](https://github.com/NEU-DSG/dailp-encoding.wiki.git) under Community-Based Design provides information about DAILP’s community-based CARE Principles.      
     - This section will describe how the principles impact teams and workflows.
 
 * **Maintaining The DAILP Project:**
