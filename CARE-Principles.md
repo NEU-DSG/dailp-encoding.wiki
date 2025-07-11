@@ -1,6 +1,6 @@
 # Overview
 
-This section will include information about DAILP’s community-based CARE Principles and will describe how the principles impact DAILP teams and workflows.
+This section will include information about DAILP’s community-based CARE Principles.
 
 # CARE Principles for Indigenous Data Governance
 
