@@ -15,7 +15,7 @@ DAILP’s reading environment includes the digital edited collections that commu
 - Transcribers: transcription, searching for spelling variations
 - Editors: review contributions and suggest comments, select documents to translate, and write front matter
 
-DAILP’s translation interface has all of these users and also includes
+DAILP’s translation interface has all of these users and also includes:
 - Administrators: Invite users to build collections, assign roles, publish collections, lead translation teams, and manage all aspects of the translation team’s workflows. 
 
 Creating and referencing user profiles while developing the site allows DAILP to build empathy for its users and design a translation interface that is valuable from their unique perspectives. This allows the site to be evaluated quickly against desired features shared among this variety of users. 
