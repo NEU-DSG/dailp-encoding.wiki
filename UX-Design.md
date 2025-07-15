@@ -2,7 +2,7 @@
 This page provides a description of DAILP’s user experience (UX) design process and accomplishments. Multiple versions of the DAILP software have been reviewed by community members to understand their specific requirements and language practices, allow for many representations to be included, and improve the software according to user needs while following a decolonial design framework. 
 
 ## Decolonial Design Framework
-DAILP’s UX research and design are based on a decolonial framework that respects historical and cultural practices, plurality of knowledge, and supports collective participation in translating documents. Cherokee speakers and community members collectively translate materials to serve their intergenerational language learning activities. Community members have outlined desired features for the reading and translating environments for DAILP. They’ve reviewed each feature for ergonomics and clarity. They’ve suggested changes along the way. 
+DAILP’s UX research and design are based on a decolonial framework that respects historical and cultural practices, plurality of knowledge, and supports collective participation in translating documents. Cherokee speakers and community members collaboratively translate materials to serve their intergenerational language learning activities. Community members have outlined desired features for the reading and translating environments for DAILP. They’ve reviewed each feature for ergonomics and clarity. They’ve suggested changes along the way. 
 
 ## Audience & User Profiles
 DAILP’s reading environment includes the digital edited collections that community members have translated. It has seven different key user groups, each with their own reasons for using the site:
@@ -28,7 +28,7 @@ Intermediate learners and language scholars can view detailed word-parts to bett
 The translation interface also allows audio recordings to be uploaded, as users emphasize the need to hear spoken information to better learn, teach, transcribe, and reclaim the language. 
 
 ## Interface Design
-DAILP uses descriptive methods that consider every concrete instance of a word as ‘primary.’ That is, no dialect or variation is preferred over others to avoid community division and the erasure of historical developments. Instead, words can be connected in a non-hierarchical manner that supports the development of collectively created resources.
+DAILP uses descriptive methods that consider every concrete instance of a word as ‘primary.’ That is, no dialect or variation is preferred over others to avoid community division and the erasure of historical developments. Instead, words can be connected in a non-hierarchical manner that supports the development of collaboratively created resources.
 
 ## Navigation and Accessibility
 Words can be tagged as similar to other words by any user analyzing a document. This allows words to be linked to one another as they appear in historically-situated, contextual use. Further, words can easily be searched in the DAILP glossary and presented alongside similar words and phrases, which avoids typical issues of dictionaries such as non-standardized representations/romanizations and the use of “head words” as opposed to unbiased presentation. 
