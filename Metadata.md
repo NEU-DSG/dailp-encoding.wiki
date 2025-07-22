@@ -1,0 +1,48 @@
+After 2025, DAILP amended and expanded existing metadata structures to support data stewardship, long-term preservation, and ease of discovery. The addition of fields such as _Type_, _Format_, and _Language_ bolster descriptive metadata across current collections, while _Keywords_, _Subject Headings_, and _Topics_ support community-oriented findability and thematic organization. Several updates adhere to [Dublin Core Metadata Terms (DCMT)](https://www.dublincore.org/specifications/dublin-core/usageguide/), including the shift from _Source Attribution_ to _Publisher_ and the recommended addition of _Creator_. 
+
+These preliminary revisions reflect DAILP’s commitment to sustainable and community-informed metadata practices. The changes are as follows:
+
+* Title
+* Collection: which Edited Collection the resource is a part of.
+* Date Created
+* Date Modified: the date and time when a resource was last updated.
+* Genre
+* Format: describes a resource’s file format, medium, or dimensions.
+* Pages: number of pages in a document and the page range included on the site
+* Creator: entity responsible for making the resource.
+* Contributors: names and roles of each person who contributed to the document. Examples: creator/author, translator, annotator, collector, etc.
+* Publisher
+* Keywords: supports discoverability and findability using a controlled vocabulary that reflects Indigenous knowledge practices and aligns with Cherokee ways of describing and relating to materials.
+* Subject Headings: terms from a controlled vocabulary that describe a resource’s subject matter.
+* Language: describes which language(s) a document was written in.
+* Spatial Coverage: describes the locations where a document was written and/or found. 
+* Citation: provides information about a document’s source (APA format), including a stable DOI (Digital Object Identifier). 
+
+Desired features to be implemented in later phases of work include:
+* Dialect: describes what particular dialect(s) a document is written in.
+* Writing System: not a current part of the DAILP project, but may be added at the request of a community in future work to describe the details of a document’s orthography (e.g. writing system, script).
+
+## Editing Metadata
+Only users with a role of Editor or Administrator are able to directly edit metadata tags, such as keywords. Other users may suggest a new tag for a document, and the new tag will display as `(Suggested)` until an Editor or Administrator approves or removes it. This allows users to submit tags they believe will be popular and beneficial to their community members. 
+
+Programmers should allow for community access to titling of keywords and knowledge to enable such collective knowledge sharing processes on the site.
+
+Each team or DAILP site should select their own Traditional Knowledge (TK) categories to include keywords that will be important and useful to the specific community members using their site. 
+
+## Metadata History
+Prior to 2025, metadata fields including the following information and were structured in this order: 
+
+* Document ID: DAILP-defined unique identifier for this document.
+* Genre
+* Source Text
+* Title
+* Page # in Source Text: the number of the page this document starts with, within a larger source (like the Willie Jumper stories). If uncertain, use 1.
+* Page Count: total number of pages contained within a document.
+* Translation Document ID: identifier of a Google Doc containing the translation, pulled from the share url of that document.
+* Image Source: a shorthand identifier for a source repository. Current possible values: beinecke, dailp.
+* Image OIDs: the IIIF OID for each page within the source repository, where each column corresponds to a page.
+* Date: date-time in ISO format like YYYY-MM-DD hh:mm:ss that indicates when this document was created.
+* Contributor Names: names of each contributor to the document, whether as creator/author, translator, annotator, collector, etc. Each name goes in a column.
+* Contributor Role: short description of the person above's role in the document, i.e. Annotator. The role should match with the person name in the same column one row above.
+* Source Attribution: where this manuscript was sourced from, i.e. Beinecke Rare Book & Manuscript Library.
+* Source Attribution Link: a link to the organization or specific record this document was sourced from. Each entry should correspond with the source just above it.
