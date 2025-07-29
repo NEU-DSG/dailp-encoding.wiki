@@ -1,0 +1,19 @@
+This document provides an overview of the Community-Based Design of the Digital Archive of Indigenous Language Persistence (DAILP). DAILP is a community-based digital archive created to support indigenous peoples’ knowledge, interpretations, and representations of the past. 
+
+DAILP’s work is initiated and sustained by community collaboration in which we develop collaborative translation environments across communities of users, develop software engineering methods to build reliable infrastructure for the archive, and create collaborative workflows that center tribal community practices and design insights. 
+
+Each step of our processes is approved and considered by community members and data sovereignty is a central importance to DAILP’s aim. 
+
+These pages under Community-Based Design show details and descriptions of the methods in which we use for language perseverance and reclamation. 
+
+* CARE Principles:
+  * [This page](https://github.com/NEU-DSG/dailp-encoding/wiki/CARE-Principles) includes information about DAILP’s community-based CARE Principles and will describe how the principles impact DAILP teams and workflows.
+* Collective Decision-Making Processes:
+  * [This page](https://github.com/NEU-DSG/dailp-encoding/wiki/Collective-Decision-Making-Process) describes how DAILP is a community-based and community-led archive as well as DAILP’s framework and structured environment.
+* Culturally Sensitive Information 
+  * [This page](https://github.com/NEU-DSG/dailp-encoding/wiki/Culturally-Sensitive-Information) emphasizes DAILP’s priority to include indigenous data sovereignty, how community members approve all published items, and describes the process of publishing documents in DAILP’s collection.
+  * The page also includes a brief overview on Traditional Knowledge (TK) Labels and mention of DAILP’s controlled vocabulary to provide options for potential implementation.
+* UX Design 
+  * [This page](https://github.com/NEU-DSG/dailp-encoding/wiki/UX-Design) provides a description of DAILP’s user experience (UX) design process and accomplishments. 
+* Metadata: 
+  * [This page](https://github.com/NEU-DSG/dailp-encoding/wiki/Metadata) provides the list of fields added to DAILP’s metadata structures after 2025, roles of different users in terms of editing the metadata, and a list of DAILP’s metadata history prior to 2025.
