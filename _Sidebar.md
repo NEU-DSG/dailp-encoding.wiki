@@ -1,5 +1,5 @@
 # Table of Contents
-- [[Home]]
+## [[Home]]
 
 ## [[Community-Based Design]]
 - [[CARE Principles]]
