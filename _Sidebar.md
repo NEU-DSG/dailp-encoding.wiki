@@ -34,7 +34,7 @@
 
 ## [[Development Processes]]
 - [[Workflows]]
-> - [User Workflows](https://github.com/NEU-DSG/dailp-encoding/wiki/Workflows#user-workflows)
+> - [User Workflows]
 > - [[Development Workflows]]
 > - [Administrative Workflows](https://github.com/NEU-DSG/dailp-encoding/wiki/Workflows#administrative-workflows)
 - [[Developer Workspace Setup]]
