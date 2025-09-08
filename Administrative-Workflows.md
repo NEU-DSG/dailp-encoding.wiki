@@ -18,12 +18,14 @@ For more specific information on DAILP’s Project Operations, check out our [La
 ## Publication Pipeline (Documents/Stories)
 Community members lead the process of selecting documents, stories, and information for DAILP’s collection and the process is approached with indigenous data sovereignty in mind. 
 
-Community members approve the documents and stories DAILP publishes as well. 
+Community members approve the documents and stories DAILP publishes as well.
+ 
+Our [Collective Decision-Making Process](https://github.com/NEU-DSG/dailp-encoding/wiki/Collective-Decision-Making-Process) page gives more details about DAILP as a community-based and community-led archive along with information about DAILP’s framework and structured environment.
 
-Our [Culturally Sensitive Information](https://github.com/NEU-DSG/dailp-encoding/wiki/Culturally-Sensitive-Information) page provides more information on DAILP’s process and approach for selecting and publishing documents. 
+Our [Culturally Sensitive Information](https://github.com/NEU-DSG/dailp-encoding/wiki/Culturally-Sensitive-Information) page provides additional information on DAILP’s process and approach for selecting and publishing documents. 
 
 ## RI: Reading Interface
-DAILP’s Reading Environment, Cherokees Writing the Keetoowah Way ([CWKW](https://dailp.northeastern.edu/collections/cwkw)), is a digital collection of edited translations designed to assist scholars, language learners, translators, and teachers through its aims to provide support for Indigenous peoples’ reading and writing practices, language learning, and understanding of words, phrases and translations. 
+DAILP's Reading Interface allows users to read edited collections, documents, document metadata, and word details. Our [User Workflows page](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows) provides on how users can use different features of DAILP’s Reading Environment. Cherokees Writing the Keetoowah Way ([CWKW](https://dailp.northeastern.edu/collections/cwkw)), is currently the only collection in the reading interface and is a digital collection of edited translations designed to assist scholars, language learners, translators, and teachers through its aims to provide support for Indigenous peoples’ reading and writing practices, language learning, and understanding of words, phrases and translations.
 
 Language learners and translators work together to create translations of the documents and texts in the collection. 
 
