@@ -4,24 +4,23 @@ This page describes different types of workflows for development processes imple
 # User Workflows 
 User Workflows are what users can do on the site. The different processes that will be described are:
 
-* **Foundations of the site:**
-  - This section will include information about the foundations of DAILP’s website. 
+* **Foundations of the Website:**
+  - This section includes information about the foundations of DAILP’s website like the menu items. 
 
-* **Accessing a collection:**
-  - This section will include the steps on how to access a collection in the site. 
+* **Navigating CWKW:**
+  - This section includes steps on how users can find and use different features of DAILP’s Reading Environment such as:
+     - Navigating from the DAILP Website to CWKW
+     - CWKW Reference Section
+     - Teaching Modules
 
-* **Logging in:**
-  - This section will include steps on how to log into the site. 
+* **Accessing A Collection:**
+  - This section includes the steps on how to access a collection in the site. 
 
-* **Changing view settings:**
-  - This section will include information and steps for how to change view settings on the site.  
+* **Viewing A Document:**
+  -  This section includes information on the tabs within each document  and how to adjust display settings. 
 
-* **Narratives/flows:**
-  - This section will include information and explanations about the narratives and flows included on the DAILP site. 
-
-* **How to edit a word:**
-  - This section will include how to edit and search for a word on the site. 
-  - It will also contain some needed information about DAILP’s language model with a link to our language model section for additional information if needed. 
+* **Viewing A Word:**
+  -  This section includes a description about the Wordpane on each Document page
 
 # Development Workflows
 This [Development Workflows page](https://github.com/NEU-DSG/dailp-encoding/wiki/Development-Workflows) describes the process of how developers maintain the code driving the website. This consists of a contribution guide and onboarding documentation. Developers can learn how to set up their computers to get started writing code.
@@ -33,36 +32,30 @@ This [Development Workflows page](https://github.com/NEU-DSG/dailp-encoding/wiki
   - This consists of what developers need to get started on coding such as Development Environment Setup, Git, Front-end, and Rust Back-end. 
 
 # Administrative Workflows
-
 This page describes what DAILP, as a project, does to organize and support tribal translation teams (e.g. Eastern Band of Cherokee Indians, Anishinaabemowin, and United Keetoowah Band of Cherokee Indians). The translation teams develop and administer processes to create their own digital edited collections. Translation teams develop content and technical documentation for their workflows and the digital edited collections they create.
 
 * **DAILP Project Team:**
-  - This section will describe what the DAILP teams are, what those teams do, and the specifics of how they operate. 
-
-  - The DAILP project creates, refines, and sustains the reading and writing environment software and technical document to handoff to the tribal translation teams. 
+  - This section describes what the DAILP teams are, what those teams do, and the specifics of how they operate. 
 
 * **DAILP Project Operations:**
-  - This section will include information about DAILP’s data entry process and content writing, which consists of collections, stories, and project information. 
-  - This will also describe DAILP’s operation within the Reading Environment, the Translation Environment, and DAILP’s Community-Based CARE Principles.
-
-  * **RI: Reading Interface:**
-    - This section will include insight into how DAILP creates the Reading Environment.
- 
-  * **TI: Translation Interface:**
-    - This section will include insight into how DAILP creates the Translation Environment. 
-
-  * **CARE Principles**
-    - The [CARE Principles page](https://github.com/NEU-DSG/dailp-encoding/wiki/CARE-Principles) under Community-Based Design provides information about DAILP’s community-based CARE Principles.      
-    - This section will describe how the principles impact teams and workflows.
+  - This section includes information about DAILP’s:
+      - **Publication Pipeline (Documents/Stories):** Provides links to some of our other pages for more details. 
+      - **RI: Reading Interface:** Includes insight into DAILP’s Reading Environment.
+      - **TI: Translation Interface:** Includes insight into DAILP’s Translation Environment. 
+      - **RI & TI:** Describes how both environments work together and provides a link another page that has more information about the RI and TI structures as well as their workflows. 
+      - **CARE Principles:** The [CARE Principles page](https://github.com/NEU-DSG/dailp-encoding/wiki/CARE-Principles) under Community-Based Design provides information about DAILP’s community-based CARE Principles. This page describes how these principles affect teams and workflows.
 
 * **Maintaining The DAILP Project:**
-  - This section will describe how DAILP maintains DAILP as a project and details documentation workflows and team-training materials. 
-
-    * **Documentation Workflows:**
-      - This will give details about the different documentation workflows within DAILP and the process of these workflows.
+  - This section describes how DAILP maintains DAILP as a project and details documentation workflows and team-training materials. 
+     - **Documentation Workflows:** Gives details about the different documentation workflows within DAILP and the process of these workflows. These documentation workflows include:
+        - Public Materials
+        - Technical Standards and Requirements
+        - Wiki
+        - Developer Documentation
+        - Internal Documentation
 
     * **Team-Training Materials:**
-      - This will describe what DAILP’s team-training materials are, how it is implemented, and the institutionalized memory of duties. 
+      - This section describes what DAILP’s team-training materials are with providing links to other pages. 
 
     * **Grants Administration:**
       - As DAILP grows, grants are an important aspect of how we support the DAILP project, workflows, and teams. 
