@@ -1,12 +1,37 @@
 # Overview
-User Workflows are what users can do on the site. Overall, the site is designed to have a reading interface and a writing interface. The different processes include:
+User Workflows are what users can do on the site. Overall, the site is designed to have a reading interface and a writing interface. 
+
+**The different processes for the Reading Interface include:**
 * Foundations of the Website
 * Navigating CWKW
+   * Navigating from the DAILP Website to CWKW 
+   * CWKW Reference Section
+      * Finding the Index
+      * Finding the Glossary 
+   * Teaching Modules
+      * Finding Reading and Writing in Cherokee
+      * Finding the Instructional Module “Thinking in Cherokee” 
+      * Finding Cherokee Verbs Module
 * Accessing A Collection
+   * Finding the ‘Body’ Section
 * Viewing A Document 
-* Viewing A Word 
+   * Tabs Within Each Document 
+   * Adjusting Display Settings 
+* Viewing A Word
+   * Wordpane
 
-Tutorials for the Translation Interface will be coming soon. 
+**The different processes for the Translation Interface include:**
+* Navigating the Translation Interface
+   * Logging in
+   * Roles and Workflows
+   * Edit A Word
+   * Searching for A Word
+   * Bookmarking A Document
+   * Adding Comments to Wordpane
+
+_**More tutorials and processes for the Translation Interface will be coming soon.**_
+
+***
 ***
 
 # Foundations for the Website:
@@ -24,7 +49,6 @@ The website is where users can access menu items such as:
 * Spotlights
   - The Spotlights menu is where users can read articles that highlight team members and their contributions. 
 
-***
 
 # How to Navigate CWKW:
 These are the steps on how users can use different features of DAILP’s Reading Environment and how to access the collaboratively translated digital collection, Cherokees Writing the Keetoowah Way ([CWKW](https://dailp.northeastern.edu/collections/cwkw)). There are some videos provided to assist users in the process of these steps. 
@@ -147,7 +171,7 @@ This module provides clickable bullet points to walk you through each of the lea
 
 </details>
 
-### Finding Thinking in Cherokee 
+### Finding the Instructional Module “Thinking in Cherokee”  
 To find the Thinking in Cherokee Module:
 1. Navigate to Table of Contents
 1. Scroll the ‘Credit’ section 
@@ -212,7 +236,6 @@ This Learning Module has clickable bullet points.
 
 </details>
 
-***
 
 # How to Access and Navigate A Collection:
 These steps are on how users can navigate CWKW’s Body Section. This is where users can find the digital collection of Cherokee documents translated by Cherokee speakers and community members as well as get steps on how to use this section’s features. 
@@ -251,7 +274,6 @@ you can find the Story of Decoration Day.
 
 </details>
 
-***
 
 # How to View A Document 
  
@@ -391,5 +413,177 @@ and that provides the tone of the word
 
 [00:39]
 and the different like tones in the- in each syllable. 
+
+</details>
+
+
+***
+
+***
+
+
+# Navigating the Translation Interface
+
+These are the steps on how users can use different features of DAILP’s Translation Interface.
+
+## How to Log in
+To log into the Website:
+1. Select this [page](https://uat.dailp.northeastern.edu/)
+1. Then, click the Log in link next to the cog in the upper right corner of the page
+1. This will take the user to a log in page to where they can sign into their account or be able to sign up for an account
+
+Once you log into the website, the user will automatically be taken to the Dashboard where Bookmarked Documents and Recent Activity of the user can be viewed. 
+
+Users can access the edited collections by going to the home page of the DAILP website and following the steps laid out on this page under ‘Navigating from the DAILP Website to CWKW’.
+
+## Roles and Workflows
+
+The different roles and workflows of the website consist of Readers, Editors, and Contributors. 
+
+A user can check their role by clicking their email on the top right of the page.
+
+The [User Groups and Roles](https://github.com/NEU-DSG/dailp-encoding/wiki/User-groups-and-roles) page provides more information on what needs and permissions these three roles have and their flows. 
+
+## How to Edit A Word
+> [!WARNING]
+> This describes a feature of the[ DAILP Translation Interface (TI)](https://github.com/NEU-DSG/dailp-encoding/wiki/UX-Design). Before starting this tutorial, make sure you are [logged in](https://uat.dailp.northeastern.edu/) and have the role contributor or editor.
+
+To edit a word:
+1. Navigate from Dashboard to a collection
+1. Open Table of Contents by clicking the gray box on the left side of the page
+1. Scroll to the ‘Body’ section in the Table of Contents
+1. Click on any of the four collections to find documents and stories
+1. Select a document
+1. In the Translation Tab of the document, click the i button next to a word to access the Wordpane
+1. Click the blue ‘Edit’ button in the upper right corner of the Wordpane 
+1. This is where users can edit a word and leave comments under the different sections such as ‘Audio’, ‘Phonetics’, ‘Word Parts’ and ‘Discussion’
+
+The [Language Model](https://github.com/NEU-DSG/dailp-encoding/wiki/Language-Model) page is where users can find a description of DAILP's language annotation and analysis processes with additional links to information about edited collections, document-level analysis and word-level analysis. 
+
+***Tutorial Video Forthcoming***
+
+
+## How to Search for A Word
+To search for a word:
+1. Navigate from Dashboard to a collection
+1. Open Table of Contents by clicking the gray box on the left side of the page
+1. Scroll to the ‘Credit’ section
+1. Click on ‘CWKW Reference’
+1. Then, click ‘Index’
+1. In Search Query, type in a Cherokee syllabary, simple phonetics, English translation, or romanized source
+1. Matches for the word appear and a user can view it in the collection by selecting Document ID
+
+[Tutorial Video: How to Search for A Word](https://drive.google.com/file/d/1EhvSCHfdfMY-LrsmkarEMl2e4EalO3rz/view?usp=sharing)
+
+<details>
+
+**<summary>Transcript of How to Search for A Word</summary>**
+
+[00:00]
+Navigate from Dashboard to a collection.
+
+[00:09]
+Open Table of Contents by clicking arrow in gray box
+
+[00:15]
+Then, scroll down to click ‘Index’
+
+[00:26]
+In Search Query, type in Cherokee syllabary, simple phonetics, English translation, or romanized source. 
+
+[00:38]
+Matches for the word appear and one can view it in our collection by selecting Document ID.
+
+</details>
+
+## How to Bookmark A Document
+To bookmark a document:
+1. Navigate from Dashboard to a collection
+1. Open Table of Contents by clicking the gray box on the left side of the page
+1. Select a document of choice under the ‘Body’ section in the Table of Contents
+1. Then, click the blue Bookmark button below the document’s title
+1. Click account above to navigate back to the Dashboard to view the bookmarked document
+
+Users can bookmark documents by clicking the bookmark button on their chosen documents. It will appear on the user account’s Dashboard.
+
+[Tutorial Video: How to Bookmark A Document](https://drive.google.com/file/d/18ht-k2vz4SgzVepH0zsvImU6yUYa7REQ/view?usp=sharing)
+
+<details>
+
+**<summary>Transcript of How to Bookmark a Document</summary>**
+
+[00:00]
+Once you’re signed in, from the Dashboard navigate to an edited collection
+
+[00:09]
+Navigate to the Table of Contents by clicking the arrow in the gray box
+
+[00:14]
+In the Table of Contents, select document of choice
+
+[00:22]
+In document of choice, click the Bookmark button 
+
+[00:30]
+Click account above to navigate back to Dashboard and view bookmark document.
+
+</details>
+
+
+## How to Add Comments on Wordpane
+To add a comment under Wordpane:
+1. First, navigate to the comments section of a Wordpane by clicking on the Information Tab of the Wordpane
+1. Then, scroll down to the Discussion section where the English Gloss and comments on the word can be found
+1. To add a comment, click the blue Comment button
+1. Once a comment in the textbox is added, click the blue Save button to post the comment
+1. To edit a comment, click the Edit button at the bottom of the Wordpane
+
+[Tutorial Video: How to Add Comments on Wordpane](https://drive.google.com/file/d/1UKG5I6USFDV4Kxlw3uC5dxGPafi0l13o/view?usp=sharing)
+
+<details>
+
+**<summary>Transcript of How to Cite a Document and Video</summary>**
+
+[00:00]
+To access the comments section of a Word-
+
+[00:03]
+pane, click on the Information tab 
+
+[00:06]
+of the Wordpane.
+
+[00:08]
+Once in the Information tab, scroll down
+
+[00:10]
+to the Discussion section. Here you
+
+[00:14]
+will find an English gloss of the word as
+
+[00:16]
+well as comments on the word. In
+
+[00:19]
+order to add a comment, click
+
+[00:21]
+Comment.
+
+[00:29]
+You can now add a comment here
+
+[00:33]
+and save.
+
+[00:37]
+And the comment has been posted. 
+
+[00:41]
+Now to edit or delete your comment, 
+
+[00:43]
+either click Edit or Delete.
 
 </details>
