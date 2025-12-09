@@ -12,7 +12,7 @@ These pages under Community-Based Design show details and descriptions of the me
   * [This page](https://github.com/NEU-DSG/dailp-encoding/wiki/Collective-Decision-Making-Process) describes how DAILP is a community-based and community-led archive as well as DAILP’s framework and structured environment.
 * Culturally Sensitive Information 
   * [This page](https://github.com/NEU-DSG/dailp-encoding/wiki/Culturally-Sensitive-Information) emphasizes DAILP’s priority to include indigenous data sovereignty, how community members approve all published items, and describes the process of publishing documents in DAILP’s collection.
-  * The page also includes a brief overview on Traditional Knowledge (TK) Labels and mention of DAILP’s controlled vocabulary to provide options for potential implementation.
+  * This page also includes a brief overview on Traditional Knowledge (TK) Labels, the TK Label's API Process, and provides linked resources to Local Contents’ website for additional information. The page describes how DAILP has integrated TK Labels into our Metadata display in the redesign of our website.
 * UX Design 
   * [This page](https://github.com/NEU-DSG/dailp-encoding/wiki/UX-Design) provides a description of DAILP’s user experience (UX) design process and accomplishments. 
 * Metadata: 
