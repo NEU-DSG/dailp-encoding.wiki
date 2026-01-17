@@ -541,7 +541,7 @@ To add a comment under Wordpane:
 
 <details>
 
-**<summary>Transcript of How to Cite a Document and Video</summary>**
+**<summary>Transcript of How to Add Comments on Wordpane</summary>**
 
 [00:00]
 To access the comments section of a Word-
