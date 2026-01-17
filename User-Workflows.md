@@ -1,9 +1,9 @@
 # Overview
-User Workflows are what users can do on the site. Overall, the site is designed to have a reading interface and a writing interface. 
+User Workflows are what users can do on the site. Overall, the site is designed to have a Reading Interface and a Translation Interface. 
 
-**The different processes for the Reading Interface include:**
-* Foundations of the Website
-* Navigating CWKW
+## The different processes for the Reading Interface include:
+* **Foundations of the Website**
+* **Navigating CWKW**
    * Navigating from the DAILP Website to CWKW 
    * CWKW Reference Section
       * Finding the Index
@@ -12,16 +12,16 @@ User Workflows are what users can do on the site. Overall, the site is designed 
       * Finding Reading and Writing in Cherokee
       * Finding the Instructional Module “Thinking in Cherokee” 
       * Finding Cherokee Verbs Module
-* Accessing A Collection
+* **Accessing A Collection**
    * Finding the ‘Body’ Section
-* Viewing A Document 
+* **Viewing A Document**
    * Tabs Within Each Document 
    * Adjusting Display Settings 
-* Viewing A Word
+* **Viewing A Word**
    * Wordpane
 
-**The different processes for the Translation Interface include:**
-* Navigating the Translation Interface
+## The different processes for the Translation Interface include:
+* **Navigating the Translation Interface**
    * Logging in
    * Roles and Workflows
    * Edit A Word
@@ -503,8 +503,7 @@ To bookmark a document:
 1. Select a document of choice under the ‘Body’ section in the Table of Contents
 1. Then, click the blue Bookmark button below the document’s title
 1. Click account above to navigate back to the Dashboard to view the bookmarked document
-
-Users can bookmark documents by clicking the bookmark button on their chosen documents. It will appear on the user account’s Dashboard.
+1. The bookmarked document should appear on the Dashboard
 
 [Tutorial Video: How to Bookmark A Document](https://drive.google.com/file/d/18ht-k2vz4SgzVepH0zsvImU6yUYa7REQ/view?usp=sharing)
 
