@@ -25,6 +25,9 @@ This section consists of what DAILP expects in code.
      - Use markdown formatting when needed
      - Like lists and *emphasis*
      - Add hard line breaks at around column 80
+  - Example message: 
+     - "add extra logging to media recorder hook"
+
 ***
 
 **Feature Branches**
@@ -243,4 +246,4 @@ direnv allow
   - Reviewing changes made by other people.
   - Tightly controlling infrastructure changes.
 * [Connect to git with ssh](https://docs.github.com/en/authentication/connecting-to-github-with-ssh).
-* For specifics information on Git Guidelines and Feature Branches, see Contribution Guide above.
+* For specifics information on Git Guidelines and Feature Branches, see [Contribution Guide](https://github.com/NEU-DSG/dailp-encoding/wiki/Development-Workflows#contribution-guide) above.
