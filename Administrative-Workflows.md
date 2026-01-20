@@ -95,7 +95,7 @@ There are different sets of documentation workflows within DAILP which include:
     * Comments provide additional context to developers.
 
 * **Internal Documentation:**
-  * **JIRA tasks:** Provide definitions of work for developers and are usually written by DAILP developers or the DAILP admin team.
+  * **GitHub projects:** Provide definitions of work for developers and are usually written by DAILP developers or the DAILP admin team.
   * **PR Discussions:** Describe what work has been done on a task, provide context about implementation, and facilitate feedback on code changes.
 
 ## Team-Training Materials
