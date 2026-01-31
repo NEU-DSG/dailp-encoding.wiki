@@ -460,8 +460,40 @@ To edit a word:
 
 The [Language Model](https://github.com/NEU-DSG/dailp-encoding/wiki/Language-Model) page is where users can find a description of DAILP's language annotation and analysis processes with additional links to information about edited collections, document-level analysis and word-level analysis. 
 
-***Tutorial Video Forthcoming***
+[Tutorial Video: How to Edit A Word](https://drive.google.com/file/d/1eRpd1mMNyE42WPnhxBE7FnQeeIREE6SC/view?usp=sharing)
 
+<details>
+
+**<summary>Transcript of How to Edit A Word</summary>**
+
+[00:00]
+In order to edit a word, we begin in the ‘Body’ section.
+
+[00:06]
+From here, click on a story.
+
+[00:09]
+Now, we can scroll down to an individual word 
+
+[00:13]
+and click on the ‘Information’ tab.
+
+[00:16]
+From here, click ‘Edit’ in the top right hand corner.
+
+[00:21]
+You can edit: the ‘English Gloss’, the ‘Phonetics’, the ‘Word Parts’,
+ 
+[00:26]
+as well as create comments and audio recordings.
+
+[00:31]
+When you’re finished editing, 
+
+[00:33]
+click ‘Save’ in the top right hand corner.
+
+</details>
 
 ## How to Search for A Word
 To search for a word:
@@ -509,7 +541,7 @@ To bookmark a document:
 
 <details>
 
-**<summary>Transcript of How to Bookmark a Document</summary>**
+**<summary>Transcript of How to Bookmark A Document</summary>**
 
 [00:00]
 Once you’re signed in, from the Dashboard navigate to an edited collection
