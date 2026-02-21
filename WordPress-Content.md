@@ -1,3 +1,6 @@
+_** **NOTE: DAILP is currently migrating away from WordPress. A new updated page will be coming soon about our new site formatting process.** **_
+
+
 ## Formatting
 
 Some elements of WordPress content may not display the same way on the final web page.
