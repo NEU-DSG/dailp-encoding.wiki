@@ -34,7 +34,7 @@ This [User Workflows page](https://github.com/NEU-DSG/dailp-encoding/wiki/User-W
     - This section describes the different roles and workflows on the website.
 
   - **Edit A Word:**
-    - This section includes steps on how a Contributor or Editor can edit a word on the Translation Interface.
+    - This section includes a tutorial on how a Contributor or Editor can edit a word on the Translation Interface.
 
   - **Searching for A Word:**
     - This section includes a tutorial on how to search for a word from Dashboard.
@@ -44,6 +44,25 @@ This [User Workflows page](https://github.com/NEU-DSG/dailp-encoding/wiki/User-W
 
   - **Adding Comments to Wordpane:**
     - This section includes a tutorial on how to add comments to Wordpane.
+
+  - **Recording Full Document Audio:**
+    - This section includes a tutorial on how to record full document audio as an Editor or Contributor.
+
+  - **Publishing Audio:** 
+    - This section includes a tutorial on how to publish audio. 
+
+  - **Adding Word Audio:**
+    - This section includes a tutorial on how to add word audio. 
+
+  - **Creating A Document:** 
+    - This section includes a tutorial on how to create a document. 
+
+  - **Creating A Collection:** 
+    - This section includes a tutorial on how to create a collection. 
+
+  - **Adding Metadata:**
+    - This section includes a tutorial on how to add Metadata. 
+
 
 **_More tutorials and processes for the Translation Interface will be coming soon._**
 
