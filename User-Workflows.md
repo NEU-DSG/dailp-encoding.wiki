@@ -2,8 +2,8 @@
 User Workflows are what users can do on the site. Overall, the site is designed to have a Reading Interface and a Translation Interface. 
 
 ## The different processes for the Reading Interface include:
-* **Foundations of the Website**
-* **Navigating CWKW**
+* **[Foundations of the Website](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows#foundations-for-the-website)**
+* **[Navigating CWKW](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows#how-to-navigate-cwkw)**
    * Navigating from the DAILP Website to CWKW 
    * CWKW Reference Section
       * Finding the Index
@@ -12,16 +12,16 @@ User Workflows are what users can do on the site. Overall, the site is designed 
       * Finding Reading and Writing in Cherokee
       * Finding the Instructional Module “Thinking in Cherokee” 
       * Finding Cherokee Verbs Module
-* **Accessing A Collection**
+* **[Accessing A Collection](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows#how-to-access-and-navigate-a-collection)**
    * Finding the ‘Body’ Section
-* **Viewing A Document**
+* **[Viewing A Document](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows#how-to-view-a-document)**
    * Tabs Within Each Document 
    * Adjusting Display Settings 
-* **Viewing A Word**
+* **[Viewing A Word](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows#how-to-view-a-word)**
    * Wordpane
 
 ## The different processes for the Translation Interface include:
-* **Navigating the Translation Interface**
+* **[Navigating the Translation Interface](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows#navigating-the-translation-interface)**
    * Logging in
    * Roles and Workflows
    * Edit A Word
