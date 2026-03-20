@@ -441,6 +441,19 @@ To log into the Website:
 Once you log into the website, the user will automatically be taken to the Dashboard where Bookmarked Documents and Recent Activity of the user can be viewed. 
 
 [Tutorial Video: How to Log In](https://drive.google.com/file/d/1uNqAn6mDAikLT8xwxUZGhFD8RbBahAbW/view?usp=sharing)
+<details>
+**<summary>Transcript of How to Log In</summary>**
+[00:00:00]
+This is how to log into the DAILP site.
+[00:00:03]
+Starting from the dashboard, go to the top right of your screen and press the Login button.
+[00:00:10]
+Once you have pressed it, you will be on the login page.
+[00:00:13]
+From here, you can input your e-mail, your password, or you can reset your password by pressing the Reset Password button, or if you don't have an account, press on the Sign Up button right below the Reset Password button.
+[00:00:28]
+As an example, you'd put it in your e-mail, and then your password in the password box, and then afterwards, you'd press login.
+</details>
 
 Users can access the edited collections by going to the home page of the DAILP website and following the steps laid out on this page under ‘Navigating from the DAILP Website to CWKW’.
 
