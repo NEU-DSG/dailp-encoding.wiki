@@ -440,6 +440,8 @@ To log into the Website:
 
 Once you log into the website, the user will automatically be taken to the Dashboard where Bookmarked Documents and Recent Activity of the user can be viewed. 
 
+[Tutorial Video: How to Log In](https://drive.google.com/file/d/1uNqAn6mDAikLT8xwxUZGhFD8RbBahAbW/view?usp=sharing)
+
 Users can access the edited collections by going to the home page of the DAILP website and following the steps laid out on this page under ‘Navigating from the DAILP Website to CWKW’.
 
 ## Roles and Workflows
