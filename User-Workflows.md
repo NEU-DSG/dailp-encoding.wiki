@@ -436,24 +436,61 @@ These are the steps on how users can use different features of DAILP’s Transla
 To log into the Website:
 1. Select this [page](https://uat.dailp.northeastern.edu/).
 1. Then, click the Log in link next to the cog in the upper right corner of the page.
-1. This will take the user to a log in page to where they can sign into their account or be able to sign up for an account.
+1. This will take the user to a log in page where they can sign into their account with their chosen email and password, reset their password, or be able to sign up for an account.
 
 Once you log into the website, the user will automatically be taken to the Dashboard where Bookmarked Documents and Recent Activity of the user can be viewed. 
 
 [Tutorial Video: How to Log In](https://drive.google.com/file/d/1uNqAn6mDAikLT8xwxUZGhFD8RbBahAbW/view?usp=sharing)
 
 <details>
+
 **<summary>Transcript of How to Log In</summary>**
+
 [00:00]
 This is how to log into the DAILP site.
+
 [00:03]
-Starting from the dashboard, go to the top right of your screen and press the Login button.
+Starting from the Dashboard, go to the
+
+[00:06]
+top right of your screen and press the
+
+[00:08]
+Login button. Once you have pressed
+
 [00:10]
-Once you have pressed it, you will be on the login page.
+ it, you will be on the login page.
+
 [00:13]
-From here, you can input your e-mail, your password, or you can reset your password by pressing the Reset Password button, or if you don't have an account, press on the Sign Up button right below the Reset Password button.
+From here, you can input your e-mail,
+
+[00:16]
+your password, or you can reset your
+
+[00:19]
+password by pressing the Reset Password
+
+[00:21]
+button, or if you don't have an account,
+
+[00:23]
+press on the Sign Up button right below
+
+[00:25]
+the Reset Password button.
+
 [00:28]
-As an example, you'd put it in your e-mail, and then your password in the password box, and then afterwards, you'd press login.
+As an example, you'd put it in your
+
+[00:30]
+e-mail, and then your password
+
+[00:33]
+in the password box,
+
+[00:36]
+and then afterwards, you'd press login.
+
 </details>
 
 Users can access the edited collections by going to the home page of the DAILP website and following the steps laid out on this page under ‘Navigating from the DAILP Website to CWKW’.
