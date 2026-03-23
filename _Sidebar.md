@@ -9,7 +9,7 @@
 - [[UX Design]]
 - [[Metadata]]
 
-## Annotation and Analysis
+## [Annotation and Analysis](https://github.com/NEU-DSG/dailp-encoding/wiki/Annotation-and-Analysis)
 - [[Language Model]]
 > - [[Edited Collections]]
 > - [[Document-Level Analysis]]
