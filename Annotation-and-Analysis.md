@@ -5,8 +5,8 @@ This document provides an overview of DAILP’s annotation and analysis processe
    * [Word-Level Analysis](https://github.com/NEU-DSG/dailp-encoding/wiki/Word-Level-Analysis):This page outlines how DAILP represents word-level language data since 2024.
 
 
-* [User Contributed Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Contributed-Audio): This page describes audio uploaded by individual users through the DAILP site before 2024.
-* [Audio Data Process](https://github.com/NEU-DSG/dailp-encoding/wiki/Audio-Data-Process): This page describes audio recorded by DAILP during Zoom sessions before 2024. 
+* [User Contributed Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Contributed-Audio): This page describes the current process of how Editors or Contributors can upload and publish audio to the DAILP site.
+* [Audio Data Process](https://github.com/NEU-DSG/dailp-encoding/wiki/Audio-Data-Process): This page describes DAILP’s past audio data process from before 2024 and our current audio data process. 
 * [Manuscript Annotation and Analysis](https://github.com/NEU-DSG/dailp-encoding/wiki/Manuscript-Annotation-and-Analysis): This page explains DAILP's internal annotation process. This includes the different layers of our annotation and translation processes as well as our internal goals and annotation workflows. 
 * [Language Specific Limitations](https://github.com/NEU-DSG/dailp-encoding/wiki/Language-Specific-Limitations): This page describes the language specific limitations of our current project design as well as what we resolved and  hope to resolve in the future as we expand to help support other languages. 
 * [Annotation and Analysis (Before 2024)](https://github.com/NEU-DSG/dailp-encoding/wiki/Annotation-and-Analysis-%28Before-2024%29): This page provides a description of DAILP’s data annotation and analysis processes prior to 2024.
