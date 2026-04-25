@@ -1,31 +1,30 @@
-# Overview
+# Overview: 
 
-This page describes audio uploaded by individual users through the DAILP site. For document audio recorded during DAILP-hosted Zoom sessions, see [Audio Data Process](https://github.com/NEU-DSG/dailp-encoding/wiki/Audio-Data-Process).
+This page describes how users with the roles Editor or Contributor can record and publish audio on the DAILP site.
 
-User Contributed Audio refers to individual word audio uploaded or recorded by users through the word pane on the DAILP site. This audio is uploaded to AWS S3 and several records are made in DAILP's database to record who contributed this audio and when.
+# Document Audio 
 
-A user's ability to upload or record audio is based on their [Groups](https://github.com/NEU-DSG/dailp-encoding/wiki/User-groups-and-roles).
+Users with the roles Editor or Contributor have the ability to record document audio on the DAILP Translation Interface (TI) using the User-contributed Audio feature. The User-contributed Audio feature is located on the pages in the collection. On the top of the page is where an Editor or Contributor can play and download existing audio made by other users with the same roles. This is also where users can record their audio using the ‘Start recording’ button. Users need to make sure to press the allow button for DAILP to use their microphones. 
 
-# Contributing audio (recording and uploading)
-
-Users on the DAILP site in the `Contributors` group may record word audio on the site. By default, user-contributed audio is not shown to readers (viewers of the site who are not signed in or who are signed in but do not have any roles). User-contributed audio must be marked to be shown to readers by a user in the `Editors` group. See [Curating Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Contributed-Audio#curating-audio) below. `Editors` can also upload audio from other programs (ie. audio from a recording session).
-
-To contribute audio, begin by selecting a word (opening the word pane) and clicking `Edit` at the top right of the pane. The controls to upload or record audio (based on your groups) should be visible in this word editing pane. If you do not have the option to upload audio, you may not have the correct groups tied to your account, and should contact a site administrator.
-
-> <img width="395" alt="Bildschirmfoto 2024-04-29 um 2 47 46 PM" src="https://github.com/NEU-DSG/dailp-encoding/assets/5622360/f8032f4c-6d1a-4ba5-a5ee-23415f72ee06">
-> 
-> **A contributor's view of the edit word pane, showing the controls to record new word audio**
-
-> <img width="390" alt="Bildschirmfoto 2024-04-29 um 2 46 55 PM" src="https://github.com/NEU-DSG/dailp-encoding/assets/5622360/ec33a017-79a7-4a5d-8ee9-72a5420e9ccd">
-> 
-> **The editor's "Upload Audio" workflow**
+<img width="700" height="260" alt="User-contributed Audio" src="https://github.com/user-attachments/assets/cff5824e-efd5-4ff6-bb5b-42824720d491" />
 
 
+After ending the recording of their audio using the ‘Stop recording’ button, an Editor or Contributor can play back their recording, delete their recording, or save their recording. 
 
-# Curating audio
-Users with the `Editors` group are responsible for showing audio contributions to readers. When an editor selects a word (opening the word pane) and clicks `Edit` they will see the controls to curate word audio. Editors may listen to each available piece of audio for a word, and select which will be shown to readers. Multiple pronunciations for each word can be shown.
+<img width="700" height="280" alt="User-contributed Audio save:delete" src="https://github.com/user-attachments/assets/d478f5eb-61f0-4c95-a5af-4a38bb395ca7" />
 
-> <img width="395" alt="Bildschirmfoto 2024-04-29 um 2 48 21 PM" src="https://github.com/NEU-DSG/dailp-encoding/assets/5622360/b4e69c4d-bb65-4569-9409-d6d32a8fcb25">
-> 
-> **The editor's panel for curating word audio, shown above the upload audio functionality.**
 
+To publish the audio under the User-contributed Audio feature, an Editor or Contributor just needs to select the checkbox under ‘Show to readers?’ Then the audio is public for everyone to see.
+
+# Word Audio
+
+Editors or Contributors also have the ability to record audio for individual word translation using DAILP’s Word Audio feature. The Word Audio feature is located on the translation pages in the collection. To access the feature users must select the information button on the right of a specific word, which opens the Wordpane. On the Wordpane, Editors or Contributors must select the Edit button to see the ‘Audio’ and the ‘Record Audio’ sections. The ‘Audio’ section is to play existing audio and the ‘Record Audio’ section is where users can record their audio of the specific word using the ‘Start recording’ button. Once the recording is completed using the ‘Stop recording’ button, users can play their audio, save their audio recording or delete their audio recording. Users can also publish their audio by selecting the checkbox under ‘Show to readers?’
+
+**For Example:** If an Editor or Contributor goes to the translation page for “Story of Millie Pigeon (1964)” in our digital collection, they have to first scroll down and find a specific syllabary word. For instance if the user chooses the Cherokee word ᎤᏥᎢ (‘her mother’), they would select the word’s icon to open the Wordpane. The Wordpane is where the user can play existing audio, record their own audio to pronounce ᎤᏥᎢ, and publish their created audio for everyone to see. 
+
+<img width="365" height="392" alt="Word Audio" src="https://github.com/user-attachments/assets/e0af3778-2f0f-421a-b14e-17c0cec796f3" />
+
+
+# Audio Tutorials
+
+DAILP’s User Workflows page has tutorials on [how to record full document audio](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows#how-to-record-full-document-audio), [how to publish audio](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows#how-to-publish-audio), and [how to add word audio](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows#how-to-add-word-audio).
