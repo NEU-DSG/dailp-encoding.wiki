@@ -1,7 +1,7 @@
 # Table of Contents
 ## [[Home]]
 
-## [[Community-Based Design]]
+## [Community-Based Design](https://github.com/NEU-DSG/dailp-encoding/wiki/Community%E2%80%90Based-Design)
 - [[CARE Principles]]
 - [[Collective Decision-Making Process]]
 - [[Data Resilience]]
