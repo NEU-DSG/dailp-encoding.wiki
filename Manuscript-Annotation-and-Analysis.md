@@ -1,6 +1,6 @@
 # Overview
 
-This page describes DAILP's internal annotation process, with a focus on internal goals and workflows. To see how this fits with DAILP's goals for community involvement, see our [Community Translation](https://dailp.northeastern.edu/home/credits/) page on our website.
+This page describes DAILP's internal annotation process, with a focus on internal goals and workflows. 
 
 # Manuscript Images and English Translations
 Our internal annotation process bridges an image of a manuscript with a free English translation provided by speakers of both Cherokee and English. Manuscript images are generally photographs or scans of a handwritten Cherokee document shared with DAILP by libraries. Free translations are created by community translators from the original manuscript image and shared with the DAILP team. Metadata for the document is also recorded, including: 
