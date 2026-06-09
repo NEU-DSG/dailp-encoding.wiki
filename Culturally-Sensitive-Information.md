@@ -24,7 +24,7 @@ In the redesign of our website, DAILP has integrated TK Labels into our Metadata
 
 ![DAILP_Metadata_TKLabels](https://github.com/user-attachments/assets/10597277-a3ec-4190-bd32-f0cbe27235ec)
 
-DAILP’s implementation of these Labels adhere to the practice of the [CARE Principles](https://www.gida-global.org/care) for Indigenous Data Governance. DAILP’s current collections do not contain Traditional Knowledge as decided by community members. 
+DAILP’s implementation of these Labels adhere to the practice of the [CARE Principles](https://www.gida-global.org/careprinciples) for Indigenous Data Governance. DAILP’s current collections do not contain Traditional Knowledge as decided by community members. 
 
 _**Disclaimer: The following overviews of the TK Label categories are pulled from [Local Contents’ website](https://localcontexts.org/labels/traditional-knowledge-labels/)**_
 
