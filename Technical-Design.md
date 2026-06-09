@@ -10,7 +10,7 @@ The DAILP application is structured into several key components, each responsibl
 
 The front-end is written in [TypeScript](https://www.typescriptlang.org/), built with [React](https://reactjs.org/) and [vite-plugin-ssr](https://vite-plugin-ssr.com/).
 
-- [Accessibility guidelines](https://github.com/NEU-DSG/dailp-encoding/wiki/Front-end-&-Web-Accessibility-Implementation)
+- [Accessibility guidelines](https://github.com/NEU-DSG/dailp-encoding/wiki/Web-Design-%26-Accessibility)
   - Prioritize accessibility throughout UI components.
   - Use [reakit](https://reakit.io/docs/get-started/) components when possible for accessible, headless UI building blocks.
 
