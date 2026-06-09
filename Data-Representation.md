@@ -73,7 +73,7 @@ We have discussed several alternatives for data representation and access.
 We use GraphQL as our domain-local data layer, but may provide a linked data add-on in the future to connect this project with the semantic web. Thus, we avoid limiting ourselves to its data representation internally because linked data isn't ideal for data storage or querying. The following are some notes from my research on LLOD.
 
 - [Linked Data example from WordNet](https://elex.link/elex2017/wp-content/uploads/2017/09/paper36.pdf): WordNet's use of linked data raises several questions around who determines the semantic hierarchy and the ontology that describes a language. By leaning on bodies like WordNet or the W3C (which consist of corporate representatives) to craft linguistically sound LD ontologies that we use to represent Cherokee, we are taking the agency out of speakers hands.
-- [JSON-LD](http://manu.sporny.org/2014/json-ld-origins-2/) can be stored in MongoDB, but it requires lots of extra schema information to handle properly.
+- [JSON-LD](https://json-ld.org/) can be stored in MongoDB, but it requires lots of extra schema information to handle properly.
 - Examples of usage: [Bilingual Dictionaries in LD](https://www.w3.org/2015/09/bpmlod-reports/bilingual-dictionaries/), [JSON-LD in MongoDB](https://www.slideshare.net/gkellogg1/jsonld-and-mongodb), [Ontolex Specification](https://www.w3.org/2016/05/ontolex/#core). 
   It's very difficult to find documentation of LLOD standards like ontolex and lexinfo. The W3C specifications are esoteric and unclear, written for internal understanding and largely relying on existing knowledge of the system.
 - Little tooling available for working with LD queries.
@@ -84,7 +84,7 @@ We use GraphQL as our domain-local data layer, but may provide a linked data add
   + [`ontolex/morph`](https://github.com/ontolex/morph): The morphology module of ontolex.
     I could only find one maintainer (?), and the `ontolex` project seems to have only a few actual contributors on GitHub.
     This particular module is very much incomplete and has [zero documentation](https://ontolex.github.io/morph/) at the moment.
-  + [mmoon](https://mmoon.org): ontology for morphology, I haven't found much more information.
+  + [mmoon](https://semantic-web-journal.net/system/files/swj2549.pdf): ontology for morphology, I haven't found much more information.
 - However much it may seem like a great tool, LD is esoteric in the technical community. It seems only useful so far for the collection of information, not for data access or manipulation.
 - Linked data sources frequently expose a public SPARQL endpoint, which is an unfortunate practice because SPARQL is built very similarly to SQL. [SPARQL injection](https://morelab.deusto.es/code_injection/index.html) is a vulnerability for the same reason that [SQL injection](https://www.w3schools.com/sql/sql_injection.asp) is why _nobody_ publicly exposes a SQL server to arbitrary queries. We can instead only allow strictly defined queries using GraphQL, which avoids a host of related issues.
 - LD allows us to define our resources in terms of some standard schemas, but there is no reason that our website needs to access the data as LD or via SPARQL. Where we gain ground is in connecting to other LD resources, like other language archives or knowledge graphs.
