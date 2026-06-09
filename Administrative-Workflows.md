@@ -125,6 +125,6 @@ DAILP plans grants with community-based teams and supports them in the applicati
 **Please see grant white papers here:**
 
 NEH DHAG Level II: 
-Cushman, E. (2024, June 30). Translating Cherokee Manuscripts: Creating a Writing Environment for DAILP. National Endowment for the Humanities.[ https://apps.neh.gov/publicquery/AwardDetail.aspx?gn=HAA-284836-22](https://apps.neh.gov/publicquery/AwardDetail.aspx?gn=HAA-284836-22)
+Cushman, E. (2024, June 30). Translating Cherokee Manuscripts: Creating a Writing Environment for DAILP. National Endowment for the Humanities. [https://awardsearch.neh.gov/AwardDetail.aspx?gn=HAA-284836-22](https://awardsearch.neh.gov/AwardDetail.aspx?gn=HAA-284836-22)
 
-The NEH DHAG Level III grant was award in December 2024 and terminated in March 2025.[ https://apps.neh.gov/publicquery/AwardDetail.aspx?gn=HAA-303987-25](https://apps.neh.gov/publicquery/AwardDetail.aspx?gn=HAA-303987-25)
+The NEH DHAG Level III grant was award in December 2024 and terminated in March 2025. [https://awardsearch.neh.gov/AwardDetail.aspx?gn=HAA-303987-25](https://awardsearch.neh.gov/AwardDetail.aspx?gn=HAA-303987-25)
