@@ -1,4 +1,4 @@
-The code for data migration lives in the [`migration/` directory](https://github.com/NEU-DSG/dailp-encoding/tree/dev/migration).
+The code for data migration lives in the [dailp-encoding/migration](https://github.com/NEU-DSG/dailp-encoding/tree/main/migration) directory.
 
 At the moment, no data is born in our MongoDB database. All data is imported from a myriad of Google Sheets using the [Sheets REST API](https://developers.google.com/sheets/api/reference/rest). The migration process for annotated texts consists of the following steps.
 
