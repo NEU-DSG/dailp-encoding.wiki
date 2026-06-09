@@ -23,7 +23,7 @@ Our[ Developer Workspace Setup](https://github.com/NEU-DSG/dailp-encoding/wiki/D
 
 All of our developer’s designs and implementations are sustained through our community-based and community-led decision-making and review process with community members. DAILP approves developer designs in light of community members’ needs and community members are included in testing the designs as well as design approval. 
 
-Our [Community-Based Design](https://github.com/NEU-DSG/dailp-encoding/wiki/Community-Based-Design) page provides an overview of our community-based design methods and links to more specific pages. The [Collective Decision-Making Process](https://github.com/NEU-DSG/dailp-encoding/wiki/Collective-Decision-Making-Process) page describes DAILP’s framework and structured environment for translation, research, and design. The [UX Design](https://github.com/NEU-DSG/dailp-encoding/wiki/UX-Design) page provides a description of DAILP’s user experience (UX) design process and accomplishments.
+Our [Community-Based Design](https://github.com/NEU-DSG/dailp-encoding/wiki/Community%E2%80%90Based-Design) page provides an overview of our community-based design methods and links to more specific pages. The [Collective Decision-Making Process](https://github.com/NEU-DSG/dailp-encoding/wiki/Collective-Decision-Making-Process) page describes DAILP’s framework and structured environment for translation, research, and design. The [UX Design](https://github.com/NEU-DSG/dailp-encoding/wiki/UX-Design) page provides a description of DAILP’s user experience (UX) design process and accomplishments.
 
 **There are some recommended steps on how to create designs and get them ready for implementation:**
 
@@ -43,8 +43,7 @@ Our [Community-Based Design](https://github.com/NEU-DSG/dailp-encoding/wiki/Comm
 
 ## Documentation
 
-Documentation is integral to DAILP’s mission to prioritize user-focused design and is an open source for tribal communities to establish their own archives for language persistence. Therefore, the DAILP Software Development team is responsible for writing both internal and external facing software and workflow documentation. Some of the documentations include public materials on the [DAILP website](https://dailp.northeastern.edu/), the Wiki, developer documentation, and internal documentations. More information about these documentation workflows can be found under the [Documentation Workflows](https://github.com/NEU-DSG/dailp-encoding/wiki/Administrative-Workflows#documentation-workflows) section on our [Administrative Workflows](https://github.com/NEU-DSG/dailp-encoding/wiki/Administrative-Workflows#documentation-workflows) page.
-
+Documentation is integral to DAILP’s mission to prioritize user-focused design and is an open source for tribal communities to establish their own archives for language persistence. Therefore, the DAILP Software Development team is responsible for writing both internal and external facing software and workflow documentation. Some of the documentations include public materials on the [DAILP website](https://dailp.northeastern.edu/), the Wiki, developer documentation, and internal documentations. More information about these documentation workflows can be found under the [Documentation Workflows](https://github.com/NEU-DSG/dailp-encoding/wiki/Administrative-Workflows#documentation-workflows) section on our [Administrative Workflows](https://github.com/NEU-DSG/dailp-encoding/wiki/Administrative-Workflows) page.
 ***
 
 # Project Planning
