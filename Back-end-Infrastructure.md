@@ -53,7 +53,7 @@ Using Nix and NixOS secures many guarantees for a project.
 
 
 The following is my notes on several alternative data storage solutions we have considered and not used thus far.
-- [Online Linguistic Database](https://www.onlinelinguisticdatabase.org/)
+- [Online Linguistic Database](https://online-linguistic-database.readthedocs.io/en/latest/)
   - DAILP started out with the OLD, but we grew out of its limitations
   - Oriented toward fieldwork, storing forms as an unstructured SQL table, leaving out tools necessary for dealing with structured historical texts and associated multimedia
   - We don't get much out of [Dative](https://www.dative.ca/), a web GUI for managing OLD data, because it doesn't facilitate community collaboration.
