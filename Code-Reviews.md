@@ -4,7 +4,7 @@ This page describes the process of code reviews that include how to authorize a 
 
 # Resources
 - [Guide to code reviews](https://www.atlassian.com/agile/software-development/code-reviews)
-- [Our code standards](../Code-Standards)
+- [Our code standards](https://github.com/NEU-DSG/dailp-encoding/wiki/Code-Standards)
 
 # Authoring a Pull Request
 1. Push your code to a non-main branch named after your changes, like `fix-audio-player-loading` or `add-backend-docs`.
