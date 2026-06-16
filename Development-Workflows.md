@@ -246,4 +246,4 @@ direnv allow
   - Reviewing changes made by other people.
   - Tightly controlling infrastructure changes.
 * [Connect to git with ssh](https://docs.github.com/en/authentication/connecting-to-github-with-ssh).
-* For specifics information on Git Guidelines and Feature Branches, see [Contribution Guide](https://github.com/NEU-DSG/dailp-encoding/wiki/Development-Workflows#contribution-guide) above.
+* For specific information on Git Guidelines and Feature Branches, see [Contribution Guide](https://github.com/NEU-DSG/dailp-encoding/wiki/Development-Workflows#contribution-guide) above.
