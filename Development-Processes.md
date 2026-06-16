@@ -31,7 +31,7 @@ Our [Community-Based Design](https://github.com/NEU-DSG/dailp-encoding/wiki/Comm
    * What is the purpose? 
    * What is your solution? 
    * Who is it designed for? 
-1. How does this improve or differ from existing solutions?
+   * How does this improve or differ from existing solutions?
 1. Expand your ideas as a functional specification through writing them down. This includes non-functional requirements, user stories, user personas, functional requirements, and any other details that clarify the problem and solution. You should be continuously thinking about these perspectives as you draft and solidify your design.
 1. Create an initial prototype draft. Drafting on paper with erasable writing utensils is recommended. This draft should focus on the experience and layout of the design as opposed to aesthetic and graphic design. 
 1. Once you have your first prototype draft, continue to evaluate and draft your designs until you have one you feel is suitable.
