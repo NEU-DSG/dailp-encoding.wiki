@@ -1,4 +1,4 @@
-Welcome to the DAILP wiki! This page should give you a short introduction to the project, while linking to more detailed documentation about its goals, design, and implementation. See more details on the [DAILP website](https://dailp.northeastern.edu).
+Welcome to the DAILP wiki! This page should provide a short introduction to the project, while linking to more detailed documentation about its goals, design, and implementation. See more details on the [DAILP website](https://dailp.northeastern.edu).
 
 ## What is DAILP?
 
