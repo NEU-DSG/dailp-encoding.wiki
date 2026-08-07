@@ -2,23 +2,23 @@
 RI User Workflows are what users can do in the Reading Interface, or Reading Environment. The Reading Interface is what users see when visiting a collection on the current [website](https://dailp.northeastern.edu/). It is made up of the digitized records in the respective indigenous language, audio files of our community members reading those records, and the translations completed through integrated language parsing.
 
 ## The different processes for the Reading Interface include:
-* **[Foundations of the Website](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows#foundations-for-the-website)**
-* **[Navigating CWKW](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows#how-to-navigate-cwkw)**
-   * Navigating from the DAILP Website to CWKW
-   * CWKW Reference Section
-      * Finding the Index
-      * Finding the Glossary 
-   * Teaching Modules
-      * Finding Reading and Writing in Cherokee
-      * Finding the Instructional Module “Thinking in Cherokee” 
-      * Finding Cherokee Verbs Module
-* **[Accessing A Collection](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows#how-to-access-and-navigate-a-collection)**
-   * Finding the ‘Body’ Section
-* **[Viewing A Document](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows#how-to-view-a-document)**
-   * Tabs Within Each Document 
-   * Adjusting Display Settings 
-* **[Viewing A Word](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows#how-to-view-a-word)**
-   * Wordpane
+* **[Foundations of the Website](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#foundations-for-the-website)**
+* **[Navigating CWKW](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#how-to-navigate-cwkw)**
+   * [Navigating from the DAILP Website to CWKW](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#navigating-from-the-dailp-website-to-cwkw)
+   * [CWKW Reference Section](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#cwkw-reference-section)
+      * [Finding the Index](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#finding-the-index)
+      * [Finding the Glossary](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#finding-the-glossary)
+   * [Teaching Modules](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#teaching-modules)
+      * [Finding Reading and Writing in Cherokee](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#finding-reading-and-writing-in-cherokee)
+      * [Finding the Instructional Module “Thinking in Cherokee”](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#finding-the-instructional-module-thinking-in-cherokee) 
+      * [Finding Cherokee Verbs Module](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#finding-cherokee-verbs-module)
+* **[Accessing A Collection](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#how-to-access-and-navigate-a-collection)**
+   * [Finding the ‘Body’ Section](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#finding-the-body-section)
+* **[Viewing A Document](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#how-to-view-a-document)**
+   * [Tabs Within Each Document](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#tabs-within-each-document)  
+   * [Adjusting Display Settings](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#adjusting-display-settings) 
+* **[Viewing A Word](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#how-to-view-a-word)**
+   * [Wordpane](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#wordpane)
 
 ***
 
