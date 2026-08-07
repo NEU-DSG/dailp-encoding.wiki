@@ -2,19 +2,19 @@
 TI User Workflows are what users can do in the Translation Interface, or Writing Environment. The Translation Interface is a collaborative online space that facilitates communications between indigenous language learners, speakers, and scholars. This environment allows users to create content presented in digital collections, invite collaborators, input metadata, and manage collections.
 
 ## The different processes for the Translation Interface include:
-* **[Navigating the Translation Interface](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows#navigating-the-translation-interface)**
-   * Logging in
-   * Roles and Workflows
-   * Edit A Word
-   * Searching for A Word
-   * Bookmarking A Document
-   * Adding Comments to Wordpane
-   * Recording Full Document Audio 
-   * Publishing Audio
-   * Adding Word Audio
-   * Creating a Document
-   * Creating a Collection
-   * Adding Metadata
+* **[Navigating the Translation Interface](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#navigating-the-translation-interface)**
+   * [Logging in](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-log-in)
+   * [Roles and Workflows](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#roles-and-workflows)
+   * [Edit A Word](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-edit-a-word)
+   * [Searching for A Word](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-search-for-a-word)
+   * [Bookmarking A Document](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-bookmark-a-document)
+   * [Adding Comments to Wordpane](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-add-comments-on-wordpane)
+   * [Recording Full Document Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-record-full-document-audio) 
+   * [Publishing Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-publish-audio)
+   * [Adding Word Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-add-word-audio)
+   * [Creating A Document](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-create-a-document)
+   * [Creating A Collection](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-create-a-collection)
+   * [Adding Metadata](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-add-metadata)
 
 ***
 
