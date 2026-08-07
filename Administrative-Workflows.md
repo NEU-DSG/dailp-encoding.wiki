@@ -27,7 +27,7 @@ Our [Collective Decision-Making Process](https://github.com/NEU-DSG/dailp-encodi
 Our [Culturally Sensitive Information](https://github.com/NEU-DSG/dailp-encoding/wiki/Culturally-Sensitive-Information) page provides additional information on DAILP’s process and approach for selecting and publishing documents. 
 
 ## Reading Interface (RI)
-DAILP's Reading Interface allows users to read edited collections, documents, document metadata, and word details. Our [User Workflows page](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows) provides how users can use different features of DAILP’s Reading Environment. Cherokees Writing the Keetoowah Way ([CWKW](https://dailp.northeastern.edu/collections/cwkw)), is currently the only collection in the Reading Interface and is a digital collection of edited translations designed to assist scholars, language learners, translators, and teachers through its aims to provide support for Indigenous peoples’ reading and writing practices, language learning, and understanding of words, phrases and translations.
+DAILP's Reading Interface allows users to read edited collections, documents, document metadata, and word details. Our [RI User Workflow](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow) page provides how users can use different features of DAILP’s Reading Environment. Cherokees Writing the Keetoowah Way ([CWKW](https://dailp.northeastern.edu/collections/cwkw)), is currently the only collection in the Reading Interface and is a digital collection of edited translations designed to assist scholars, language learners, translators, and teachers through its aims to provide support for Indigenous peoples’ reading and writing practices, language learning, and understanding of words, phrases and translations.
 
 Language learners and translators work together to create translations of the documents and texts in the collection. 
 
@@ -41,6 +41,8 @@ DAILP’s Translation Environments are collaborative through communities of user
 Cherokee community members and English first-language speakers, translators, and learners are collaborators that work closely with the design of the digital translation environment. 
 
 Administrators run the user groups of the translation environments and oversee all aspects of the translation team’s workflows. 
+
+Our [TI User Workflow](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow) page provides on how users can use different features of DAILP’s Translation Interface.
 
 ## RI & TI
 DAILP’s Reading and Translation Interfaces function as two sides of the same coin, complementing one another to support DAILP's aim for collaborative translation, language learning, preservation, and perseverance of indigenous languages. Our [UX Design](https://github.com/NEU-DSG/dailp-encoding/wiki/UX-Design) page has more details of the RI and TI structures and workflows.
