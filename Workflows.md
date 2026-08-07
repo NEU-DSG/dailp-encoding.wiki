@@ -1,70 +1,72 @@
 # Overview
 This page describes different types of workflows for development processes implemented from 2024 and onward. The various workflows are composed of information that can inform administrators and developers of the capabilities of the site. 
 
+***
+
 # User Workflows 
-This [User Workflows page](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows) describes what users can do on the site. The different processes that will be described are within the Reading Interface and Translation Interface.
+User Workflows are what users can do on the site. Overall, the site is designed to have a Reading Interface and a Translation Interface. The information for user workflow processes within the Reading Interface and Translation interface are organized into two separate pages. 
 
-## Processes within the Reading Interface include:
+## RI User Workflow 
+The [Reading Interface (RI) User Workflow](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow) page includes the following processes: 
 
-* **Foundations of the Website:**
+* **[Foundations of the Website:](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#foundations-for-the-website)**
   - This section includes information about the foundations of DAILP’s website like the menu items. 
 
-* **Navigating CWKW:**
+* **[Navigating CWKW:](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#how-to-navigate-cwkw)**
   - This section includes a tutorial on how users can find and use different features of DAILP’s Reading Environment such as:
-     - Navigating from the DAILP Website to CWKW
-     - CWKW Reference Section
-     - Teaching Modules
+     - [Navigating from the DAILP Website to CWKW](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#navigating-from-the-dailp-website-to-cwkw)
+     - [CWKW Reference Section](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#cwkw-reference-section)
+     - [Teaching Modules](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#teaching-modules)
 
-* **Accessing A Collection:**
+* **[Accessing A Collection:](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#how-to-access-and-navigate-a-collection)**
   - This section includes a tutorial on how to access a collection in the site. 
 
-* **Viewing A Document:**
+* **[Viewing A Document:](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#how-to-view-a-document)**
   -  This section includes information on the tabs within each document and how to adjust display settings. 
 
-* **Viewing A Word:**
+* **[Viewing A Word:](https://github.com/NEU-DSG/dailp-encoding/wiki/RI-User-Workflow#how-to-view-a-word)**
   -  This section includes a tutorial on how to access the Wordpane on each Document page.
 
-## Processes within the Translation interface Include:
 
-* **Navigating the Translation Interface:**
-  - **Logging in:**
+## TI User Workflow 
+The [Translation Interface (TI) User Workflow](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow) page includes the following processes: 
+
+* **[Navigating the Translation Interface](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#navigating-the-translation-interface)**
+  - **[Logging in:](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-log-in)**
     - This section includes steps on how to log into the website. 
 
-  - **Roles and Workflows:**
+  - **[Roles and Workflows](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#roles-and-workflows)**
     - This section describes the different roles and workflows on the website.
 
-  - **Edit A Word:**
+  - **[Edit A Word](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-edit-a-word)**
     - This section includes a tutorial on how a Contributor or Editor can edit a word on the Translation Interface.
 
-  - **Searching for A Word:**
+  - **[Searching for A Word](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-search-for-a-word)**
     - This section includes a tutorial on how to search for a word from Dashboard.
 
-  - **Bookmarking A Document:**
+  - **[Bookmarking A Document](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-bookmark-a-document)**
     - This section includes a tutorial on how to bookmark a document so it appears on a user account’s Dashboard.
 
-  - **Adding Comments to Wordpane:**
+  - **[Adding Comments to Wordpane](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-add-comments-on-wordpane)**
     - This section includes a tutorial on how to add comments to Wordpane.
 
-  - **Recording Full Document Audio:**
+  - **[Recording Full Document Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-record-full-document-audio)**
     - This section includes a tutorial on how to record full document audio as an Editor or Contributor.
 
-  - **Publishing Audio:** 
+  - **[Publishing Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-publish-audio)** 
     - This section includes a tutorial on how to publish audio. 
 
-  - **Adding Word Audio:**
+  - **[Adding Word Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-add-word-audio)**
     - This section includes a tutorial on how to add word audio. 
 
-  - **Creating A Document:** 
+  - **[Creating A Document](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-create-a-document)** 
     - This section includes a tutorial on how to create a document. 
 
-  - **Creating A Collection:** 
+  - **[Creating A Collection](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-create-a-collection)** 
     - This section includes a tutorial on how to create a collection. 
 
-  - **Adding Metadata:**
+  - **[Adding Metadata](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-add-metadata)**
     - This section includes a tutorial on how to add Metadata. 
-
-
-**_More tutorials and processes for the Translation Interface will be coming soon._**
 
 ***
 
