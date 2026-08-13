@@ -13,8 +13,7 @@ By Spring 2024, the project began shifting toward a new user contribution workfl
 
 The front-end aspects of DAILP’s audio data process include the ability to record, save, and publish document and individual word audio on the DAILP Translation Interface (TI). Editors and Contributors have the ability to contribute audio. 
 
-Our [User Contributed Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Contributed-Audio) page and [User Workflows](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows) page have additional information about how Editors and Contributors can use DAILP’s audio features. 
-
+Our [User Contributed Audio](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Contributed-Audio) page and [TI User Workflow](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow) page have additional information about how Editors and Contributors can use DAILP’s audio features.
 
 Once audio is recorded on DAILP Translation Interface (TI), the audio file directly uploads to the DAILP AWS media server. The audio metadata, which includes who made the audio and when the audio was created, is saved to the database. 
 
