@@ -27,4 +27,4 @@ Editors or Contributors also have the ability to record audio for individual wor
 
 # Audio Tutorials
 
-DAILP’s User Workflows page has tutorials on [how to record full document audio](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows#how-to-record-full-document-audio), [how to publish audio](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows#how-to-publish-audio), and [how to add word audio](https://github.com/NEU-DSG/dailp-encoding/wiki/User-Workflows#how-to-add-word-audio).
+DAILP’s TI User Workflow page has tutorials on [how to record full document audio](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-record-full-document-audio), [how to publish audio](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-publish-audio), and [how to add word audio](https://github.com/NEU-DSG/dailp-encoding/wiki/TI-User-Workflow#how-to-add-word-audio).
