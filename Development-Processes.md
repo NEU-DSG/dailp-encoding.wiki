@@ -55,7 +55,7 @@ Meetings, Slack, GitHub, and Google Drive.
 
 ### Meetings
 
-All meetings are held in person or over Zoom. DAILP has weekly overall team meetings and the development teams have additional weekly meetings. 
+All meetings are held in person or over Microsoft Teams. DAILP has weekly overall team meetings and the development teams have additional weekly meetings. 
 
 **DAILP Team Meetings:**
 
