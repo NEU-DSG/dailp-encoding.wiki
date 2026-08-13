@@ -121,7 +121,7 @@ This contains helpful information about what is needed to get started on coding 
 
 **General programs checklist**
 * Have Slack downloaded and set up.
-* Have Zoom downloaded and set up.
+* Have Microsoft Teams downloaded and set up.
 * Have access to an ideal work environment with macos or Windows.
 * Have Nix set up.
 * Install direnv.
