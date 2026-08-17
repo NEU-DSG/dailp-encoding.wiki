@@ -111,13 +111,7 @@ For all members being on-boarded to the DAILP team, we provide the following tea
 
 * Documentation of a Glossary of Terms that is frequently used by DAILP teams.
 
-The team-training materials for the Development team is provided on the[ Development Workflows page](https://github.com/NEU-DSG/dailp-encoding/wiki/Development-Workflows) and [Developer Workspace Setup page.](https://github.com/NEU-DSG/dailp-encoding/wiki/Developer-Workspace-Setup)
-
-_**Upcoming for Spring of 2026, DAILP will also provide documentation of our Development and Linguistic teams, training materials on software, and materials for onboarding co-ops.**_   
-
-*_**If you would like to see these Team-Training Materials, please reach out to @chullings**_
-
-
+DAILP has documentation of our Development and Linguistic teams, training materials on software, and materials for onboarding co-ops. The team-training materials for the Development team is provided on the[ Development Workflows page](https://github.com/NEU-DSG/dailp-encoding/wiki/Development-Workflows) and [Developer Workspace Setup page.](https://github.com/NEU-DSG/dailp-encoding/wiki/Developer-Workspace-Setup) Additionally, please see our [Development Process](https://github.com/NEU-DSG/dailp-encoding/wiki/Development-Processes) page for onboarding related to development workflows.
 
 ## Grants Administration
 As DAILP grows, grants are an important aspect of how we support the DAILP project, workflows, and teams.
